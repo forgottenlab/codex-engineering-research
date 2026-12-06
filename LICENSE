@@ -1,0 +1,18 @@
+# Licensing scope
+
+ForgottenLab is the public research attribution. The maintainer has confirmed
+the rights and authority to grant the licenses described below.
+
+- **CC BY 4.0** ([full text](LICENSES/CC-BY-4.0.txt)) covers original research
+  prose in the root READMEs and the study's Markdown documents, and the
+  licensable original material in the study's JSON datasets under
+  `studies/deterministic-local-execution/data/` and evidence projections under
+  `studies/deterministic-local-execution/evidence/`. It applies only to rights the
+  licensor can grant. Record ForgottenLab as the public research attribution.
+- **MIT** ([full text](LICENSES/MIT.txt)) covers the original verification script
+  at `studies/deterministic-local-execution/scripts/verify_published_data.py`.
+  The approved script copyright notice is `Copyright (c) 2026 ForgottenLab`.
+- Third-party quotations, referenced works, and other material outside the
+  licensor's ownership or control remain subject to their original rights and
+  applicable terms. This notice makes no claim of exclusive ownership over
+  facts or numerical observations.

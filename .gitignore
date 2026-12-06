@@ -1,0 +1,6 @@
+# Local project context and task history
+/.ai/
+
+# Local verification artifacts
+__pycache__/
+*.pyc

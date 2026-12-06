@@ -1,0 +1,170 @@
+{
+  "evidence_ids": [
+    "E06",
+    "E05"
+  ],
+  "executions": [
+    {
+      "session_alias": "native-ok",
+      "turn": "T1",
+      "cli_version": "0.173.0",
+      "git_arguments": [
+        "symbolic-ref",
+        "--short",
+        "HEAD"
+      ],
+      "recorded_source": "user_shell",
+      "command_status": "completed",
+      "native_exit_code": 0,
+      "recorded_user_result_exit_code": 0,
+      "business_projection": {
+        "kind": "business_lines",
+        "value": [
+          "main"
+        ]
+      },
+      "diagnostic_tags": [
+        "CursorPosition",
+        "invalid_handle"
+      ],
+      "invalid_handle_occurrences": 2
+    },
+    {
+      "session_alias": "native-ok",
+      "turn": "T2",
+      "cli_version": "0.173.0",
+      "git_arguments": [
+        "symbolic-ref",
+        "--short",
+        "HEAD"
+      ],
+      "recorded_source": "user_shell",
+      "command_status": "completed",
+      "native_exit_code": 0,
+      "recorded_user_result_exit_code": 0,
+      "business_projection": {
+        "kind": "business_lines",
+        "value": [
+          "main"
+        ]
+      },
+      "diagnostic_tags": [
+        "CursorPosition",
+        "invalid_handle"
+      ],
+      "invalid_handle_occurrences": 2
+    },
+    {
+      "session_alias": "native-ok",
+      "turn": "T3",
+      "cli_version": "0.173.0",
+      "git_arguments": [
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=all"
+      ],
+      "recorded_source": "user_shell",
+      "command_status": "completed",
+      "native_exit_code": 0,
+      "recorded_user_result_exit_code": 0,
+      "business_projection": {
+        "kind": "business_lines",
+        "value": [
+          " M tracked.txt",
+          "?? review-notes.txt"
+        ]
+      },
+      "diagnostic_tags": [
+        "CursorPosition",
+        "invalid_handle"
+      ],
+      "invalid_handle_occurrences": 2
+    },
+    {
+      "session_alias": "native-ok",
+      "turn": "T4",
+      "cli_version": "0.173.0",
+      "git_arguments": [
+        "log",
+        "-n",
+        "3",
+        "--oneline",
+        "--no-decorate",
+        "--no-color"
+      ],
+      "recorded_source": "user_shell",
+      "command_status": "completed",
+      "native_exit_code": 0,
+      "recorded_user_result_exit_code": 0,
+      "business_projection": {
+        "kind": "commit_prefixes",
+        "value": [
+          "624612f",
+          "a7c0bdb",
+          "34602b0"
+        ]
+      },
+      "diagnostic_tags": [
+        "CursorPosition",
+        "invalid_handle"
+      ],
+      "invalid_handle_occurrences": 2
+    },
+    {
+      "session_alias": "native-detached",
+      "turn": "T1",
+      "cli_version": "0.174.0",
+      "git_arguments": [
+        "symbolic-ref",
+        "--short",
+        "HEAD"
+      ],
+      "recorded_source": "user_shell",
+      "command_status": "failed",
+      "native_exit_code": 1,
+      "recorded_user_result_exit_code": 1,
+      "business_projection": {
+        "kind": "business_lines",
+        "value": [
+          "fatal: ref HEAD is not a symbolic ref"
+        ]
+      },
+      "diagnostic_tags": [
+        "CursorPosition",
+        "invalid_handle",
+        "detached_HEAD_fatal"
+      ],
+      "invalid_handle_occurrences": 2
+    }
+  ],
+  "direct_git_detached_reference": {
+    "kind": "separate_direct_git_measurement",
+    "exit_code": 128
+  },
+  "session_record_counts": [
+    {
+      "alias": "native-ok",
+      "assistant_messages": 0,
+      "local_tool_calls": 0,
+      "local_usage_records": 0,
+      "local_token_count_events": 0
+    },
+    {
+      "alias": "native-detached",
+      "assistant_messages": 0,
+      "local_tool_calls": 0,
+      "local_usage_records": 0,
+      "local_token_count_events": 0
+    }
+  ],
+  "separate_context_observation": {
+    "alias": "4A-context",
+    "cli_version": "0.173.0",
+    "kind": "audited_message_markers",
+    "previous_user_result_contains_cursor_error": true,
+    "later_assistant_contains_git_version_marker": true,
+    "later_assistant_contains_prior_synthetic_marker": true,
+    "later_assistant_reports_cursor_error": true
+  },
+  "upstream_request_count": null
+}

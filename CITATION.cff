@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Use the archive citation when referring to the repository. Use the preferred citation when citing the individual research report."
+title: "Codex Engineering Research"
+type: dataset
+authors:
+  - name: "ForgottenLab"
+repository-code: "https://github.com/forgottenlab/codex-engineering-research"
+preferred-citation:
+  type: report
+  title: "Deterministic Local Execution and LLM Collaboration in Codex"
+  authors:
+    - name: "ForgottenLab"
+  url: "https://github.com/forgottenlab/codex-engineering-research/blob/main/studies/deterministic-local-execution/RESEARCH-REPORT.md"

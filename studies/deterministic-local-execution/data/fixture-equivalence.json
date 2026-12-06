@@ -1,0 +1,35 @@
+{
+  "semantic_equality": true,
+  "frozen_raw_bytes": 852,
+  "frozen_crlf_count": 33,
+  "frozen_lf_normalized_bytes": 819,
+  "submitted_payload_bytes": 818,
+  "staged_submitted_artifact_bytes": 819,
+  "prompt_reported_prepared_characters": 1078,
+  "prompt_actual_code_points": 1044,
+  "prepared_prompt_exact_text_available": false,
+  "frozen_locked_paths_per_fixture": 15,
+  "audited_frozen_commit_prefixes": [
+    {
+      "prefix": "624612f",
+      "full_id": "624612f5b0a6e646448ecd34868c5685cdee28f2"
+    },
+    {
+      "prefix": "a7c0bdb",
+      "full_id": "a7c0bdb3d34b9e4e25e69e8a4e5c30b3719d04d2"
+    },
+    {
+      "prefix": "34602b0",
+      "full_id": "34602b0cc1a8381fdd421bc68c1180a4c10e460c"
+    }
+  ],
+  "equal_fields": [
+    "provenance",
+    "data.branch",
+    "data.status",
+    "data.recent_commits (ordered IDs and subjects)",
+    "data.summary",
+    "data.tracked_diff",
+    "data.review_notes_text"
+  ]
+}

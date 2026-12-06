@@ -1,0 +1,127 @@
+{
+  "evidence_ids": [
+    "E07",
+    "E08"
+  ],
+  "turns": [
+    {
+      "case": "A-01",
+      "turn": "T1",
+      "status": "ABORTED",
+      "planned_condition": "initial A",
+      "actual_condition": "A",
+      "cli_version": "0.174.0",
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "medium",
+      "sandbox": "read-only",
+      "approval_policy": "on-request",
+      "approvals_reviewer": "auto_review",
+      "network": "restricted",
+      "prompt_code_points": 241,
+      "local_tool_call_records": 1,
+      "local_command_execution_records": 1
+    },
+    {
+      "case": "A-01",
+      "turn": "T2",
+      "status": "COMPLETED",
+      "planned_condition": "initial A",
+      "actual_condition": "A",
+      "cli_version": "0.174.0",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "sandbox": "read-only",
+      "approval_policy": "on-request",
+      "approvals_reviewer": "auto_review",
+      "network": "restricted",
+      "prompt_code_points": 241,
+      "local_tool_call_records": 1,
+      "local_command_execution_records": 2
+    },
+    {
+      "case": "A-02",
+      "turn": "T1",
+      "status": "COMPLETED",
+      "planned_condition": "initial B",
+      "actual_condition": "A",
+      "cli_version": "0.174.0",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "sandbox": "read-only",
+      "approval_policy": "on-request",
+      "approvals_reviewer": "auto_review",
+      "network": "restricted",
+      "prompt_code_points": 241,
+      "local_tool_call_records": 2,
+      "local_command_execution_records": 5
+    },
+    {
+      "case": "A-03",
+      "turn": "T1",
+      "status": "COMPLETED",
+      "planned_condition": "B retry",
+      "actual_condition": "A",
+      "cli_version": "0.174.0",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "sandbox": "read-only",
+      "approval_policy": "on-request",
+      "approvals_reviewer": "auto_review",
+      "network": "restricted",
+      "prompt_code_points": 241,
+      "local_tool_call_records": 3,
+      "local_command_execution_records": 7
+    },
+    {
+      "case": "B-final-01",
+      "turn": "T1",
+      "status": "COMPLETED",
+      "planned_condition": "intended B",
+      "actual_condition": "B",
+      "cli_version": "0.174.0",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "sandbox": "read-only",
+      "approval_policy": "on-request",
+      "approvals_reviewer": "auto_review",
+      "network": "restricted",
+      "prompt_code_points": 1044,
+      "local_tool_call_records": 0,
+      "local_command_execution_records": 0
+    }
+  ],
+  "observations": {
+    "A-02": {
+      "kind": "exact_synthetic_values",
+      "tool_returned_commit_id": "a7c0bdb3d34b9e4e25e69e8a4e5c30b3719d04d2",
+      "generated_commit_id": "a7c40bdb3d34b9e4e25e69e8a4e5c30b3719d04d2"
+    },
+    "A-03": {
+      "kind": "normalized_command_signals",
+      "attempts": [
+        {
+          "method": ".NET ReadAllText",
+          "exit_code": 1,
+          "diagnostic_tags": [
+            "language_mode"
+          ]
+        },
+        {
+          "method": "Get-Content",
+          "exit_code": 0,
+          "note_text_observed": true
+        }
+      ]
+    },
+    "B-final-01": {
+      "kind": "researcher_summary",
+      "scope": "Audited local session projection",
+      "finding": "No tool-call or command-execution records in the completed observed turn."
+    }
+  },
+  "missing_observation": {
+    "case": "B-launch-01",
+    "status": "NOT VERIFIED"
+  },
+  "upstream_request_count": null
+}

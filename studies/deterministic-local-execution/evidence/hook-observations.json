@@ -1,0 +1,44 @@
+{
+  "evidence_ids": [
+    "E03"
+  ],
+  "study": "N07",
+  "cli_version": "0.173.0",
+  "platform": "Windows",
+  "event": "UserPromptSubmit",
+  "handler_type": "PowerShell command",
+  "conditions": [
+    {
+      "group": "A",
+      "matcher": null,
+      "prompt_class": "normal",
+      "handler_start_records": 1,
+      "invocation_alias": "N07-1"
+    },
+    {
+      "group": "A",
+      "matcher": null,
+      "prompt_class": "explicit",
+      "handler_start_records": 1,
+      "invocation_alias": "N07-2"
+    },
+    {
+      "group": "B",
+      "matcher": "^@run\\(",
+      "prompt_class": "normal",
+      "handler_start_records": 1,
+      "invocation_alias": "N07-3"
+    },
+    {
+      "group": "B",
+      "matcher": "^@run\\(",
+      "prompt_class": "explicit",
+      "handler_start_records": 1,
+      "invocation_alias": "N07-4"
+    }
+  ],
+  "distinct_recorded_pids": 4,
+  "distinct_recorded_invocations": 4,
+  "observations_per_condition": 1,
+  "isolated_handler_start_latency_ms": null
+}

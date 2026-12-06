@@ -1,0 +1,41 @@
+<h1 align="center">Codex 工程研究</h1>
+
+<p align="center">聚焦 Codex、确定性执行、大语言模型协作与上下文工程的独立实证工程研究档案。</p>
+
+<p align="center">🌐 <a href="README.md">English</a> · <strong>简体中文</strong></p>
+
+## 研究目的
+
+本档案记录人、本地程序与大语言模型如何在工程任务中分工，以及观察到各项结果时的具体条件。本研究独立开展，并非 OpenAI 官方出版物。
+
+## 研究原则
+
+- 以记录的观测支撑研究主张，区分观测与解释。
+- 保留测量结果、软件版本、实验偏差和阻塞案例，为比较提供完整的背景。
+- 公开经过审阅的证据并交代来源与方法，让读者核查现有数据能支持哪些结论。
+
+## 研究索引
+
+| 研究 | 阅读入口 |
+| --- | --- |
+| Codex 中的确定性本地执行与大语言模型协作 | [English](studies/deterministic-local-execution/README.md) · [简体中文](studies/deterministic-local-execution/README.zh-CN.md) |
+
+## 验证与证据边界
+
+在仓库根目录用 Python 3 运行独立校验器。它只使用标准库，在本地读取研究文件。
+
+```text
+python -I -B studies/deterministic-local-execution/scripts/verify_published_data.py
+```
+
+校验器核对现有用量、评分、计时与夹具数据的一致性，并复核双语报告中的部分数值。原始捕获与私有夹具不在归档范围内。校验通过无法证明原始捕获的完整性或真实性、实际上游请求或费用，以及人工评分判断的有效性。研究附录说明了这些边界，以及复做历史步骤所需的材料和授权。[复现与独立验证](studies/deterministic-local-execution/REPRODUCTION.zh-CN.md)
+
+## 署名与引用
+
+研究公开署名为 **ForgottenLab**。研究分析、实现和文稿准备的部分工作使用了 AI 辅助。研究报告区分模型输出、研究者观察和确定性检查。
+
+引用档案时使用 [CITATION.cff](CITATION.cff) 中的档案条目。引用首项研究的发现时，使用其中的首选引文，并指向研究报告。[英文报告](studies/deterministic-local-execution/RESEARCH-REPORT.md) · [简体中文报告](studies/deterministic-local-execution/RESEARCH-REPORT.zh-CN.md)
+
+## 许可
+
+本档案对原创研究文档与可许可的研究数据采用 [CC BY 4.0](LICENSES/CC-BY-4.0.txt)，对原创校验脚本采用 [MIT](LICENSES/MIT.txt)。第三方材料仍受原有权利和适用条款约束。[完整许可范围](LICENSE)
