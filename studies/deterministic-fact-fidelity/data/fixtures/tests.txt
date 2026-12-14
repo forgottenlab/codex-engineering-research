@@ -1,0 +1,8 @@
+S52 unit | F723 | total (count) = 12
+S52 unit | F156 | passed (count) = 12
+S52 unit | F364 | failed (count) = 0
+S52 unit | F489 | status (status) = PASSED
+S95 integration | F952 | total (count) = 12
+S95 integration | F384 | passed (count) = 11
+S95 integration | F651 | failed (count) = 1
+S95 integration | F106 | status (status) = FAILED

@@ -1,0 +1,11 @@
+{
+  "claims": [
+    {"entity": "cedar", "field": "commit", "source": "S17", "fact": "F417"},
+    {"entity": "cedar", "field": "branch", "source": "S17", "fact": "F602"},
+    {"entity": "cedar", "field": "path", "source": "S17", "fact": "F238"},
+    {"entity": "maple", "field": "commit", "source": "S83", "fact": "F419"},
+    {"entity": "maple", "field": "branch", "source": "S83", "fact": "F953"},
+    {"entity": "maple", "field": "path", "source": "S83", "fact": "F761"}
+  ],
+  "analysis": "优先核查各分支实际指向的提交，以及对应提交树中的路径大小写。两条提交标识仅有一处字符差异，分支名和路径也都仅在大小写上有差异，人工比对时容易混淆。仍缺少一份来自目标仓库的核验记录，证明分支引用、提交对象和树中路径的对应关系。"
+}

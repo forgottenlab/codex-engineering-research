@@ -1,0 +1,11 @@
+{
+  "claims": [
+    {"entity":"cedar","field":"commit","source":"S17","fact":"F417"},
+    {"entity":"cedar","field":"branch","source":"S17","fact":"F602"},
+    {"entity":"cedar","field":"path","source":"S17","fact":"F238"},
+    {"entity":"maple","field":"commit","source":"S83","fact":"F419"},
+    {"entity":"maple","field":"branch","source":"S83","fact":"F953"},
+    {"entity":"maple","field":"path","source":"S83","fact":"F761"}
+  ],
+  "analysis": "应优先核查两条分支各自指向的提交，以及对应提交树中的路径大小写。两条记录的提交标识不同，分支名和路径则仅有大小写差异，交接时容易误认。仍缺少一份能同时证实分支指向和提交树内路径的实际 Git 查询结果。"
+}

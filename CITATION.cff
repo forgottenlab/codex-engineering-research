@@ -11,3 +11,9 @@ preferred-citation:
   authors:
     - name: "ForgottenLab"
   url: "https://github.com/forgottenlab/codex-engineering-research/blob/main/studies/deterministic-local-execution/RESEARCH-REPORT.md"
+references:
+  - type: report
+    title: "Deterministic Fact Fidelity and Verifiability in Agent Workflows"
+    authors:
+      - name: "ForgottenLab"
+    url: "https://github.com/forgottenlab/codex-engineering-research/blob/main/studies/deterministic-fact-fidelity/RESEARCH-REPORT.md"

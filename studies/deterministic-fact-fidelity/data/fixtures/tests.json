@@ -1,0 +1,10 @@
+[
+  {"source":"S52","entity":"unit","fact":"F723","field":"total","type":"count","value":12},
+  {"source":"S52","entity":"unit","fact":"F156","field":"passed","type":"count","value":12},
+  {"source":"S52","entity":"unit","fact":"F364","field":"failed","type":"count","value":0},
+  {"source":"S52","entity":"unit","fact":"F489","field":"status","type":"status","value":"PASSED"},
+  {"source":"S95","entity":"integration","fact":"F952","field":"total","type":"count","value":12},
+  {"source":"S95","entity":"integration","fact":"F384","field":"passed","type":"count","value":11},
+  {"source":"S95","entity":"integration","fact":"F651","field":"failed","type":"count","value":1},
+  {"source":"S95","entity":"integration","fact":"F106","field":"status","type":"status","value":"FAILED"}
+]

@@ -1,0 +1,13 @@
+comparison	fixture	fixed	left_slot	right_slot	left_pass	right_pass	left_bindings	right_bindings	same_layer_complete	result	reason
+A/B	git	V	01	08	NA	True	NA	6	False	incomplete	01 excluded under original rule
+A/B	git	C	10	06	True	True	6	6	True	both_pass	
+A/B	build	V	04	12	True	True	6	6	True	both_pass	
+A/B	build	C	09	02	True	True	6	6	True	both_pass	
+A/B	tests	V	11	05	True	True	8	8	True	both_pass	
+A/B	tests	C	03	07	True	True	8	8	True	both_pass	
+V/C	git	A	01	10	NA	True	NA	6	False	incomplete	01 excluded under original rule
+V/C	git	B	08	06	True	True	6	6	True	both_pass	
+V/C	build	A	04	09	True	True	6	6	True	both_pass	
+V/C	build	B	12	02	True	True	6	6	True	both_pass	
+V/C	tests	A	11	03	True	True	8	8	True	both_pass	
+V/C	tests	B	05	07	True	True	8	8	True	both_pass	

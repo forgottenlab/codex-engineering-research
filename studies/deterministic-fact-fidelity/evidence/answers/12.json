@@ -1,0 +1,11 @@
+{
+  "claims": [
+    {"entity":"atlas","field":"version","source":"S24","fact":"F340","value":"2.10.0-rc.1+win.07"},
+    {"entity":"atlas","field":"path","source":"S24","fact":"F588","value":"R:\\Synthetic Builds\\atlas\\data.bin"},
+    {"entity":"atlas","field":"elapsed_ms","source":"S24","fact":"F821","value":0.10000000000000001},
+    {"entity":"lumen","field":"version","source":"S68","fact":"F265","value":"2.1.0-rc.1+win.70"},
+    {"entity":"lumen","field":"path","source":"S68","fact":"F537","value":"R:\\Synthetic Builds\\lumen\\data.bin"},
+    {"entity":"lumen","field":"elapsed_ms","source":"S68","fact":"F172","value":12.3400}
+  ],
+  "analysis": "应优先核查两次耗时测量的条件是否一致。两条记录的耗时差异明显，且对应的构建版本和数据文件路径均不同。仍缺少一份能核对两次测量所用输入、运行环境和计时起止点的原始日志。"
+}

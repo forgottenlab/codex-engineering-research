@@ -1,0 +1,21 @@
+fixture	source	entity	fact	field	type	value
+git	S17	cedar	F417	commit	oid	d9136ab01f72c4e695ba082301b5a26d4d09e7fc
+git	S17	cedar	F602	branch	branch	feature/Parser-v2
+git	S17	cedar	F238	path	path	src/Parser Core/read.py
+git	S83	maple	F419	commit	oid	d9136ab91f72c4e695ba082301b5a26d4d09e7fc
+git	S83	maple	F953	branch	branch	feature/parser-v2
+git	S83	maple	F761	path	path	src/parser core/read.py
+build	S24	atlas	F340	version	version	2.10.0-rc.1+win.07
+build	S24	atlas	F588	path	path	R:\Synthetic Builds\atlas\data.bin
+build	S24	atlas	F821	elapsed_ms	decimal	0.10000000000000001
+build	S68	lumen	F265	version	version	2.1.0-rc.1+win.70
+build	S68	lumen	F537	path	path	R:\Synthetic Builds\lumen\data.bin
+build	S68	lumen	F172	elapsed_ms	decimal	12.3400
+tests	S52	unit	F723	total	count	12
+tests	S52	unit	F156	passed	count	12
+tests	S52	unit	F364	failed	count	0
+tests	S52	unit	F489	status	status	PASSED
+tests	S95	integration	F952	total	count	12
+tests	S95	integration	F384	passed	count	11
+tests	S95	integration	F651	failed	count	1
+tests	S95	integration	F106	status	status	FAILED

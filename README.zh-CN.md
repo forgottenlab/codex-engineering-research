@@ -19,16 +19,20 @@
 | 研究 | 阅读入口 |
 | --- | --- |
 | Codex 中的确定性本地执行与大语言模型协作 | [English](studies/deterministic-local-execution/README.md) · [简体中文](studies/deterministic-local-execution/README.zh-CN.md) |
+| 智能体工作流中的确定性事实保真与可验证性 | [English](studies/deterministic-fact-fidelity/README.md) · [简体中文](studies/deterministic-fact-fidelity/README.zh-CN.md) |
 
 ## 验证与证据边界
 
-在仓库根目录用 Python 3 运行独立校验器。它只使用标准库，在本地读取研究文件。
+在仓库根目录使用 Python 3 运行两项研究的独立校验器。它们只使用标准库，在本地读取研究文件。
 
 ```text
 python -I -B studies/deterministic-local-execution/scripts/verify_published_data.py
+python -I -B -S studies/deterministic-fact-fidelity/scripts/verify_published_data.py
 ```
 
-校验器核对现有用量、评分、计时与夹具数据的一致性，并复核双语报告中的部分数值。原始捕获与私有夹具不在归档范围内。校验通过无法证明原始捕获的完整性或真实性、实际上游请求或费用，以及人工评分判断的有效性。研究附录说明了这些边界，以及复做历史步骤所需的材料和授权。[复现与独立验证](studies/deterministic-local-execution/REPRODUCTION.zh-CN.md)
+首项研究的校验器核对现有用量、评分、计时与夹具数据的一致性，并复核双语报告中的部分数值。原始捕获与私有夹具不在归档范围内。校验通过无法证明原始捕获的完整性或真实性、实际上游请求或费用，以及人工评分判断的有效性。研究附录说明了这些边界，以及复做历史步骤所需的材料和授权。[复现与独立验证](studies/deterministic-local-execution/REPRODUCTION.zh-CN.md)
+
+Research 002 的校验器复算公开答复的得分，并核对来源绑定、数值表和配对记录。复算无法认证私有原始捕获、确认实际后端输入或重现模型会话。[数值复算与独立核验](studies/deterministic-fact-fidelity/REPRODUCTION.zh-CN.md)
 
 ## 署名与引用
 
@@ -36,6 +40,8 @@ python -I -B studies/deterministic-local-execution/scripts/verify_published_data
 
 引用档案时使用 [CITATION.cff](CITATION.cff) 中的档案条目。引用首项研究的发现时，使用其中的首选引文，并指向研究报告。[英文报告](studies/deterministic-local-execution/RESEARCH-REPORT.md) · [简体中文报告](studies/deterministic-local-execution/RESEARCH-REPORT.zh-CN.md)
 
+引用 Research 002 时，使用 [CITATION.cff](CITATION.cff) 中的对应条目，并指向研究报告。[英文报告](studies/deterministic-fact-fidelity/RESEARCH-REPORT.md) · [简体中文报告](studies/deterministic-fact-fidelity/RESEARCH-REPORT.zh-CN.md)
+
 ## 许可
 
-本档案对原创研究文档与可许可的研究数据采用 [CC BY 4.0](LICENSES/CC-BY-4.0.txt)，对原创校验脚本采用 [MIT](LICENSES/MIT.txt)。第三方材料仍受原有权利和适用条款约束。[完整许可范围](LICENSE)
+本档案对原创研究文档与可许可的研究数据采用 [CC BY 4.0](LICENSES/CC-BY-4.0.txt)，对明确列入许可范围的原创 Python 代码采用 [MIT](LICENSES/MIT.txt)。Research 002 的模型生成答复经批准作为研究证据披露，许可范围不包含这些答复。第三方材料仍受原有权利和适用条款约束。[完整许可范围](LICENSE)

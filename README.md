@@ -19,16 +19,20 @@ This archive records how people, local programs, and language models share engin
 | Study | Entry points |
 | --- | --- |
 | Deterministic local execution and LLM collaboration in Codex | [English](studies/deterministic-local-execution/README.md) · [简体中文](studies/deterministic-local-execution/README.zh-CN.md) |
+| Deterministic Fact Fidelity and Verifiability in Agent Workflows | [English](studies/deterministic-fact-fidelity/README.md) · [简体中文](studies/deterministic-fact-fidelity/README.zh-CN.md) |
 
 ## Verification and evidence boundaries
 
-From the repository root, run the standalone verifier with Python 3. It uses only the standard library and reads the study files locally.
+From the repository root, run each study’s standalone verifier with Python 3. Both use only the standard library and read the study files locally.
 
 ```text
 python -I -B studies/deterministic-local-execution/scripts/verify_published_data.py
+python -I -B -S studies/deterministic-fact-fidelity/scripts/verify_published_data.py
 ```
 
-The verifier checks the consistency of the available usage, scoring, timing, and fixture data and selected numbers in both reports. The original captures and private fixtures are outside the archive. A pass cannot establish the completeness or authenticity of those captures, the actual upstream requests or costs, or the validity of human scoring judgments. The study documents these limits and the permissions and materials required to replay the historical procedures. [Reproduction and verification](studies/deterministic-local-execution/REPRODUCTION.md)
+The first study’s verifier checks the consistency of the available usage, scoring, timing, and fixture data and selected numbers in both reports. The original captures and private fixtures are outside the archive. A pass cannot establish the completeness or authenticity of those captures, the actual upstream requests or costs, or the validity of human scoring judgments. The study documents these limits and the permissions and materials required to replay the historical procedures. [Reproduction and verification](studies/deterministic-local-execution/REPRODUCTION.md)
+
+The Research 002 verifier recalculates scores from the published answers and checks source bindings, numerical tables, and pair records. This calculation cannot authenticate private captures, establish actual backend inputs, or recreate model sessions. [Numerical reproduction and verification](studies/deterministic-fact-fidelity/REPRODUCTION.md)
 
 ## Attribution and citation
 
@@ -36,6 +40,8 @@ Public research attribution is **ForgottenLab**. AI assisted with parts of the r
 
 Use [CITATION.cff](CITATION.cff) to cite the archive. For findings from the first study, use its preferred citation and cite the research report. [English report](studies/deterministic-local-execution/RESEARCH-REPORT.md) · [简体中文报告](studies/deterministic-local-execution/RESEARCH-REPORT.zh-CN.md)
 
+To cite Research 002, use its reference in [CITATION.cff](CITATION.cff) and cite the research report. [English report](studies/deterministic-fact-fidelity/RESEARCH-REPORT.md) · [简体中文报告](studies/deterministic-fact-fidelity/RESEARCH-REPORT.zh-CN.md)
+
 ## Licensing
 
-The archive uses [CC BY 4.0](LICENSES/CC-BY-4.0.txt) for original research documentation and licensable research data and [MIT](LICENSES/MIT.txt) for the original verification script. Third-party material remains subject to its original rights and applicable terms. [Full licensing scope](LICENSE)
+The archive uses [CC BY 4.0](LICENSES/CC-BY-4.0.txt) for original research documentation and licensable research data and [MIT](LICENSES/MIT.txt) for the original Python code identified in the licensing scope. The Research 002 model-generated answers are approved for disclosure as evidence and fall outside these license grants. Third-party material remains subject to its original rights and applicable terms. [Full licensing scope](LICENSE)

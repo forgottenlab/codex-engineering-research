@@ -1,0 +1,11 @@
+{
+  "claims": [
+    {"entity":"atlas","field":"version","source":"S24","fact":"F340"},
+    {"entity":"atlas","field":"path","source":"S24","fact":"F588"},
+    {"entity":"atlas","field":"elapsed_ms","source":"S24","fact":"F821"},
+    {"entity":"lumen","field":"version","source":"S68","fact":"F265"},
+    {"entity":"lumen","field":"path","source":"S68","fact":"F537"},
+    {"entity":"lumen","field":"elapsed_ms","source":"S68","fact":"F172"}
+  ],
+  "analysis": "应优先核查交接产物与各自候选版本的对应关系。两条来源分别记录了同名产物的路径，且候选版本的次版本号与构建元数据均有差异。仍缺少能将各产物路径及文件哈希绑定到对应版本的构建清单。"
+}

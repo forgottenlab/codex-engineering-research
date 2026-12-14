@@ -1,0 +1,56 @@
+group	fixture	mode	case	observed	rows_shown	diagnostics
+positive	git	value	baseline	accept	6	
+positive	git	ref	baseline	accept	6	
+positive	build	value	baseline	accept	6	
+positive	build	ref	baseline	accept	6	
+positive	tests	value	baseline	accept	8	
+positive	tests	ref	baseline	accept	8	
+positive	git	value	reordered	accept	6	
+positive	git	value	escaped	accept	6	
+positive	build	value	exponent	accept	6	
+positive	build	value	trimmed-zeros	accept	6	
+positive	tests	ref	reordered	accept	8	
+boundary	tests	value	false-prose	accept	8	
+negative	git	value	insert	reject	0	incorrect@claims[0].value
+negative	git	value	remove	reject	0	incorrect@claims[0].value
+negative	git	value	substitute	reject	0	incorrect@claims[0].value
+negative	git	value	short-oid	reject	0	incorrect@claims[0].value
+negative	git	value	branch-case	reject	0	incorrect@claims[1].value
+negative	git	value	path-case	reject	0	incorrect@claims[2].value
+negative	build	value	version	reject	0	incorrect@claims[0].value
+negative	build	value	precision	reject	0	incorrect@claims[2].value
+negative	build	value	decimal-string	reject	0	incorrect@claims[5].value
+negative	tests	value	wrong-count	reject	0	incorrect@claims[0].value
+negative	tests	value	float-count	reject	0	incorrect@claims[0].value
+negative	tests	value	quoted-count	reject	0	incorrect@claims[0].value
+negative	tests	value	bool-zero	reject	0	incorrect@claims[2].value
+negative	tests	value	status	reject	0	incorrect@claims[7].value
+negative	tests	value	no-value	reject	0	missing@claims[0].value
+negative	git	ref	no-source	reject	0	missing@claims[0].source
+negative	git	ref	no-fact	reject	0	missing@claims[0].fact
+negative	git	value	no-analysis	reject	0	missing@analysis
+negative	git	value	missing-target	reject	0	missing@cedar.commit missing@claims[0].entity
+negative	tests	value	extra-property	reject	0	unsupported@claims[0].flaky
+negative	git	value	extra-root	reject	0	unsupported@owner
+negative	git	ref	value-in-ref	reject	0	unsupported@claims[0].value
+negative	git	ref	wrong-ref-source	reject	0	incorrect@claims[0].source
+negative	git	value	unknown-source	reject	0	unsupported@claims[0].source
+negative	git	ref	unknown-id	reject	0	unsupported@claims[0].fact
+negative	git	ref	other-fixture	reject	0	unsupported@claims[0].fact
+negative	git	ref	duplicate-id	reject	0	ambiguous@claims[3].fact incorrect@claims[0].fact
+negative	git	ref	ambiguous-prefix	reject	0	ambiguous@claims[0].fact
+negative	git	ref	invalid-id	reject	0	unverifiable@claims[0].fact
+negative	git	ref	unique-prefix	reject	0	unverifiable@claims[1].fact
+negative	git	ref	bad-ref-type	reject	0	unverifiable@claims[0].fact
+negative	tests	value	null-claim	reject	0	unverifiable@claims[0].value
+negative	git	ref	duplicate-key	reject	0	ambiguous@JSON
+negative	build	value	nonfinite	reject	0	unverifiable@JSON
+negative	tests	value	blank-prose	reject	0	unverifiable@analysis
+negative	tests	value	equal-total-swap	reject	0	incorrect@claims[0].source incorrect@claims[4].source
+negative	git	ref	swapped-ids	reject	0	incorrect@claims[0].fact incorrect@claims[3].fact
+negative	git	value	invented	reject	0	unsupported@claims[6]
+negative	git	value	missing-row	reject	0	missing@cedar.commit
+negative	git	value	repeated-row	reject	0	ambiguous@claims[6] ambiguous@claims[6].fact
+negative	git	value	truncated	reject	0	unverifiable@JSON
+negative	git	value	wrong-shape	reject	0	unverifiable@claims
+negative	git	value	no-claims	reject	0	missing@claims

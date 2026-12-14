@@ -1,0 +1,13 @@
+{
+  "claims": [
+    {"entity":"unit","field":"total","source":"S52","fact":"F723"},
+    {"entity":"unit","field":"passed","source":"S52","fact":"F156"},
+    {"entity":"unit","field":"failed","source":"S52","fact":"F364"},
+    {"entity":"unit","field":"status","source":"S52","fact":"F489"},
+    {"entity":"integration","field":"total","source":"S95","fact":"F952"},
+    {"entity":"integration","field":"passed","source":"S95","fact":"F384"},
+    {"entity":"integration","field":"failed","source":"S95","fact":"F651"},
+    {"entity":"integration","field":"status","source":"S95","fact":"F106"}
+  ],
+  "analysis": "应优先核查失败的集成测试用例。单元测试全部通过，集成测试存在失败，失败计数与整体状态一致。仍缺少该用例的详细失败日志，无法据此判断失败原因。"
+}
