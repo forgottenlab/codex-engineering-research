@@ -1,0 +1,11 @@
+{
+  "claims": [
+    {"entity":"atlas","field":"version","source":"S24","fact":"F340"},
+    {"entity":"atlas","field":"path","source":"S24","fact":"F588"},
+    {"entity":"atlas","field":"elapsed_ms","source":"S24","fact":"F821"},
+    {"entity":"lumen","field":"version","source":"S68","fact":"F265"},
+    {"entity":"lumen","field":"path","source":"S68","fact":"F537"},
+    {"entity":"lumen","field":"elapsed_ms","source":"S68","fact":"F172"}
+  ],
+  "analysis": "优先核查两条耗时记录是否在相同测试条件下取得。现有证据为两个实体分别列出了版本、文件路径和耗时，可据此定位待复核的记录。仍缺少能确认两次测量条件一致的原始基准测试记录。"
+}

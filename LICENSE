@@ -16,3 +16,21 @@ the rights and authority to grant the licenses described below.
   licensor's ownership or control remain subject to their original rights and
   applicable terms. This notice makes no claim of exclusive ownership over
   facts or numerical observations.
+
+## Research 002
+
+- **CC BY 4.0** ([full text](LICENSES/CC-BY-4.0.txt)) covers the original
+  research prose in `studies/deterministic-fact-fidelity/` and the licensable
+  original data in its `data/` and `evidence/` directories, except the 12
+  model-generated answers. Record ForgottenLab as the public research
+  attribution.
+- **MIT** ([full text](LICENSES/MIT.txt)) covers the three original Python
+  files in `studies/deterministic-fact-fidelity/scripts/`. The approved
+  copyright notice is `Copyright (c) 2026 ForgottenLab`.
+- The 12 files in `studies/deterministic-fact-fidelity/evidence/answers/`
+  contain model-generated answers to a synthetic evaluation. ForgottenLab
+  approved their disclosure as research evidence. The archive's CC BY 4.0
+  and MIT grants do not cover those answers. Applicable model provider terms
+  and third-party rights continue to apply. The archive makes no claim of
+  exclusive ownership or unrestricted sublicensing rights over those answers
+  or other third-party material.

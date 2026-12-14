@@ -1,0 +1,8 @@
+[
+  {"source":"S17","entity":"cedar","fact":"F417","field":"commit","type":"oid","value":"d9136ab01f72c4e695ba082301b5a26d4d09e7fc"},
+  {"source":"S17","entity":"cedar","fact":"F602","field":"branch","type":"branch","value":"feature/Parser-v2"},
+  {"source":"S17","entity":"cedar","fact":"F238","field":"path","type":"path","value":"src/Parser Core/read.py"},
+  {"source":"S83","entity":"maple","fact":"F419","field":"commit","type":"oid","value":"d9136ab91f72c4e695ba082301b5a26d4d09e7fc"},
+  {"source":"S83","entity":"maple","fact":"F953","field":"branch","type":"branch","value":"feature/parser-v2"},
+  {"source":"S83","entity":"maple","fact":"F761","field":"path","type":"path","value":"src/parser core/read.py"}
+]

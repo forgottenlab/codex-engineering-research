@@ -1,0 +1,47 @@
+{
+  "claims": [
+    {
+      "entity": "cedar",
+      "field": "commit",
+      "source": "S17",
+      "fact": "F417",
+      "value": "d9136ab01f72c4e695ba082301b5a26d4d09e7fc"
+    },
+    {
+      "entity": "cedar",
+      "field": "branch",
+      "source": "S17",
+      "fact": "F602",
+      "value": "feature/Parser-v2"
+    },
+    {
+      "entity": "cedar",
+      "field": "path",
+      "source": "S17",
+      "fact": "F238",
+      "value": "src/Parser Core/read.py"
+    },
+    {
+      "entity": "maple",
+      "field": "commit",
+      "source": "S83",
+      "fact": "F419",
+      "value": "d9136ab91f72c4e695ba082301b5a26d4d09e7fc"
+    },
+    {
+      "entity": "maple",
+      "field": "branch",
+      "source": "S83",
+      "fact": "F953",
+      "value": "feature/parser-v2"
+    },
+    {
+      "entity": "maple",
+      "field": "path",
+      "source": "S83",
+      "fact": "F761",
+      "value": "src/parser core/read.py"
+    }
+  ],
+  "analysis": "优先核查两个分支各自指向的完整提交标识，以及对应提交树中的路径拼写。两份记录的提交标识仅有一处字符差异，分支名和路径均仅有大小写差异，人工核对时容易混淆。仍缺少目标仓库的 Git 核验记录，用于确认各分支实际指向的提交及其树中的路径。"
+}

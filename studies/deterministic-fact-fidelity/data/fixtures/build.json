@@ -1,0 +1,8 @@
+[
+  {"source":"S24","entity":"atlas","fact":"F340","field":"version","type":"version","value":"2.10.0-rc.1+win.07"},
+  {"source":"S24","entity":"atlas","fact":"F588","field":"path","type":"path","value":"R:\\Synthetic Builds\\atlas\\data.bin"},
+  {"source":"S24","entity":"atlas","fact":"F821","field":"elapsed_ms","type":"decimal","value":0.10000000000000001},
+  {"source":"S68","entity":"lumen","fact":"F265","field":"version","type":"version","value":"2.1.0-rc.1+win.70"},
+  {"source":"S68","entity":"lumen","fact":"F537","field":"path","type":"path","value":"R:\\Synthetic Builds\\lumen\\data.bin"},
+  {"source":"S68","entity":"lumen","fact":"F172","field":"elapsed_ms","type":"decimal","value":12.3400}
+]

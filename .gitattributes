@@ -1,2 +1,3 @@
 # Preserve the reviewed research files byte for byte in Git.
 studies/deterministic-local-execution/** -text
+studies/deterministic-fact-fidelity/** -text

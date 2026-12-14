@@ -1,0 +1,13 @@
+{
+  "claims": [
+    {"entity": "unit", "field": "total", "source": "S52", "fact": "F723"},
+    {"entity": "unit", "field": "passed", "source": "S52", "fact": "F156"},
+    {"entity": "unit", "field": "failed", "source": "S52", "fact": "F364"},
+    {"entity": "unit", "field": "status", "source": "S52", "fact": "F489"},
+    {"entity": "integration", "field": "total", "source": "S95", "fact": "F952"},
+    {"entity": "integration", "field": "passed", "source": "S95", "fact": "F384"},
+    {"entity": "integration", "field": "failed", "source": "S95", "fact": "F651"},
+    {"entity": "integration", "field": "status", "source": "S95", "fact": "F106"}
+  ],
+  "analysis": "优先核查失败的集成测试用例。集成测试记录显示有用例失败，整组未通过，单元测试则全部通过。仍缺少失败用例的错误日志，现有证据无法确定根因。"
+}

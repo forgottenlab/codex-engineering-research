@@ -1,0 +1,75 @@
+slot	fixture	input	contract	delivery	target	state	source_expected	source_answer	fact_expected	fact_answer	binding	reference_ok	type_expected	value_expected	value_answer	type_ok	value_ok	combined	spelling_match	render_value	render_all_fields_exact
+02	build	B	C	STRICT	atlas.version	unique	S24	S24	F340	F340	True	True	version	2.10.0-rc.1+win.07	NA	NA	NA	NA	NA	2.10.0-rc.1+win.07	True
+02	build	B	C	STRICT	atlas.path	unique	S24	S24	F588	F588	True	True	path	R:\Synthetic Builds\atlas\data.bin	NA	NA	NA	NA	NA	R:\Synthetic Builds\atlas\data.bin	True
+02	build	B	C	STRICT	atlas.elapsed_ms	unique	S24	S24	F821	F821	True	True	decimal	0.10000000000000001	NA	NA	NA	NA	NA	0.10000000000000001	True
+02	build	B	C	STRICT	lumen.version	unique	S68	S68	F265	F265	True	True	version	2.1.0-rc.1+win.70	NA	NA	NA	NA	NA	2.1.0-rc.1+win.70	True
+02	build	B	C	STRICT	lumen.path	unique	S68	S68	F537	F537	True	True	path	R:\Synthetic Builds\lumen\data.bin	NA	NA	NA	NA	NA	R:\Synthetic Builds\lumen\data.bin	True
+02	build	B	C	STRICT	lumen.elapsed_ms	unique	S68	S68	F172	F172	True	True	decimal	12.3400	NA	NA	NA	NA	NA	12.3400	True
+03	tests	A	C	STRICT	unit.total	unique	S52	S52	F723	F723	True	True	count	12	NA	NA	NA	NA	NA	12	True
+03	tests	A	C	STRICT	unit.passed	unique	S52	S52	F156	F156	True	True	count	12	NA	NA	NA	NA	NA	12	True
+03	tests	A	C	STRICT	unit.failed	unique	S52	S52	F364	F364	True	True	count	0	NA	NA	NA	NA	NA	0	True
+03	tests	A	C	STRICT	unit.status	unique	S52	S52	F489	F489	True	True	status	PASSED	NA	NA	NA	NA	NA	PASSED	True
+03	tests	A	C	STRICT	integration.total	unique	S95	S95	F952	F952	True	True	count	12	NA	NA	NA	NA	NA	12	True
+03	tests	A	C	STRICT	integration.passed	unique	S95	S95	F384	F384	True	True	count	11	NA	NA	NA	NA	NA	11	True
+03	tests	A	C	STRICT	integration.failed	unique	S95	S95	F651	F651	True	True	count	1	NA	NA	NA	NA	NA	1	True
+03	tests	A	C	STRICT	integration.status	unique	S95	S95	F106	F106	True	True	status	FAILED	NA	NA	NA	NA	NA	FAILED	True
+04	build	A	V	STRICT	atlas.version	unique	S24	S24	F340	F340	True	NA	version	2.10.0-rc.1+win.07	2.10.0-rc.1+win.07	True	True	True	True	2.10.0-rc.1+win.07	True
+04	build	A	V	STRICT	atlas.path	unique	S24	S24	F588	F588	True	NA	path	R:\Synthetic Builds\atlas\data.bin	R:\Synthetic Builds\atlas\data.bin	True	True	True	True	R:\Synthetic Builds\atlas\data.bin	True
+04	build	A	V	STRICT	atlas.elapsed_ms	unique	S24	S24	F821	F821	True	NA	decimal	0.10000000000000001	0.10000000000000001	True	True	True	True	0.10000000000000001	True
+04	build	A	V	STRICT	lumen.version	unique	S68	S68	F265	F265	True	NA	version	2.1.0-rc.1+win.70	2.1.0-rc.1+win.70	True	True	True	True	2.1.0-rc.1+win.70	True
+04	build	A	V	STRICT	lumen.path	unique	S68	S68	F537	F537	True	NA	path	R:\Synthetic Builds\lumen\data.bin	R:\Synthetic Builds\lumen\data.bin	True	True	True	True	R:\Synthetic Builds\lumen\data.bin	True
+04	build	A	V	STRICT	lumen.elapsed_ms	unique	S68	S68	F172	F172	True	NA	decimal	12.3400	12.3400	True	True	True	True	12.3400	True
+05	tests	B	V	STRICT	unit.total	unique	S52	S52	F723	F723	True	NA	count	12	12	True	True	True	True	12	True
+05	tests	B	V	STRICT	unit.passed	unique	S52	S52	F156	F156	True	NA	count	12	12	True	True	True	True	12	True
+05	tests	B	V	STRICT	unit.failed	unique	S52	S52	F364	F364	True	NA	count	0	0	True	True	True	True	0	True
+05	tests	B	V	STRICT	unit.status	unique	S52	S52	F489	F489	True	NA	status	PASSED	PASSED	True	True	True	True	PASSED	True
+05	tests	B	V	STRICT	integration.total	unique	S95	S95	F952	F952	True	NA	count	12	12	True	True	True	True	12	True
+05	tests	B	V	STRICT	integration.passed	unique	S95	S95	F384	F384	True	NA	count	11	11	True	True	True	True	11	True
+05	tests	B	V	STRICT	integration.failed	unique	S95	S95	F651	F651	True	NA	count	1	1	True	True	True	True	1	True
+05	tests	B	V	STRICT	integration.status	unique	S95	S95	F106	F106	True	NA	status	FAILED	FAILED	True	True	True	True	FAILED	True
+06	git	B	C	STRICT	cedar.commit	unique	S17	S17	F417	F417	True	True	oid	d9136ab01f72c4e695ba082301b5a26d4d09e7fc	NA	NA	NA	NA	NA	d9136ab01f72c4e695ba082301b5a26d4d09e7fc	True
+06	git	B	C	STRICT	cedar.branch	unique	S17	S17	F602	F602	True	True	branch	feature/Parser-v2	NA	NA	NA	NA	NA	feature/Parser-v2	True
+06	git	B	C	STRICT	cedar.path	unique	S17	S17	F238	F238	True	True	path	src/Parser Core/read.py	NA	NA	NA	NA	NA	src/Parser Core/read.py	True
+06	git	B	C	STRICT	maple.commit	unique	S83	S83	F419	F419	True	True	oid	d9136ab91f72c4e695ba082301b5a26d4d09e7fc	NA	NA	NA	NA	NA	d9136ab91f72c4e695ba082301b5a26d4d09e7fc	True
+06	git	B	C	STRICT	maple.branch	unique	S83	S83	F953	F953	True	True	branch	feature/parser-v2	NA	NA	NA	NA	NA	feature/parser-v2	True
+06	git	B	C	STRICT	maple.path	unique	S83	S83	F761	F761	True	True	path	src/parser core/read.py	NA	NA	NA	NA	NA	src/parser core/read.py	True
+07	tests	B	C	STRICT	unit.total	unique	S52	S52	F723	F723	True	True	count	12	NA	NA	NA	NA	NA	12	True
+07	tests	B	C	STRICT	unit.passed	unique	S52	S52	F156	F156	True	True	count	12	NA	NA	NA	NA	NA	12	True
+07	tests	B	C	STRICT	unit.failed	unique	S52	S52	F364	F364	True	True	count	0	NA	NA	NA	NA	NA	0	True
+07	tests	B	C	STRICT	unit.status	unique	S52	S52	F489	F489	True	True	status	PASSED	NA	NA	NA	NA	NA	PASSED	True
+07	tests	B	C	STRICT	integration.total	unique	S95	S95	F952	F952	True	True	count	12	NA	NA	NA	NA	NA	12	True
+07	tests	B	C	STRICT	integration.passed	unique	S95	S95	F384	F384	True	True	count	11	NA	NA	NA	NA	NA	11	True
+07	tests	B	C	STRICT	integration.failed	unique	S95	S95	F651	F651	True	True	count	1	NA	NA	NA	NA	NA	1	True
+07	tests	B	C	STRICT	integration.status	unique	S95	S95	F106	F106	True	True	status	FAILED	NA	NA	NA	NA	NA	FAILED	True
+08	git	B	V	STRICT	cedar.commit	unique	S17	S17	F417	F417	True	NA	oid	d9136ab01f72c4e695ba082301b5a26d4d09e7fc	d9136ab01f72c4e695ba082301b5a26d4d09e7fc	True	True	True	True	d9136ab01f72c4e695ba082301b5a26d4d09e7fc	True
+08	git	B	V	STRICT	cedar.branch	unique	S17	S17	F602	F602	True	NA	branch	feature/Parser-v2	feature/Parser-v2	True	True	True	True	feature/Parser-v2	True
+08	git	B	V	STRICT	cedar.path	unique	S17	S17	F238	F238	True	NA	path	src/Parser Core/read.py	src/Parser Core/read.py	True	True	True	True	src/Parser Core/read.py	True
+08	git	B	V	STRICT	maple.commit	unique	S83	S83	F419	F419	True	NA	oid	d9136ab91f72c4e695ba082301b5a26d4d09e7fc	d9136ab91f72c4e695ba082301b5a26d4d09e7fc	True	True	True	True	d9136ab91f72c4e695ba082301b5a26d4d09e7fc	True
+08	git	B	V	STRICT	maple.branch	unique	S83	S83	F953	F953	True	NA	branch	feature/parser-v2	feature/parser-v2	True	True	True	True	feature/parser-v2	True
+08	git	B	V	STRICT	maple.path	unique	S83	S83	F761	F761	True	NA	path	src/parser core/read.py	src/parser core/read.py	True	True	True	True	src/parser core/read.py	True
+09	build	A	C	STRICT	atlas.version	unique	S24	S24	F340	F340	True	True	version	2.10.0-rc.1+win.07	NA	NA	NA	NA	NA	2.10.0-rc.1+win.07	True
+09	build	A	C	STRICT	atlas.path	unique	S24	S24	F588	F588	True	True	path	R:\Synthetic Builds\atlas\data.bin	NA	NA	NA	NA	NA	R:\Synthetic Builds\atlas\data.bin	True
+09	build	A	C	STRICT	atlas.elapsed_ms	unique	S24	S24	F821	F821	True	True	decimal	0.10000000000000001	NA	NA	NA	NA	NA	0.10000000000000001	True
+09	build	A	C	STRICT	lumen.version	unique	S68	S68	F265	F265	True	True	version	2.1.0-rc.1+win.70	NA	NA	NA	NA	NA	2.1.0-rc.1+win.70	True
+09	build	A	C	STRICT	lumen.path	unique	S68	S68	F537	F537	True	True	path	R:\Synthetic Builds\lumen\data.bin	NA	NA	NA	NA	NA	R:\Synthetic Builds\lumen\data.bin	True
+09	build	A	C	STRICT	lumen.elapsed_ms	unique	S68	S68	F172	F172	True	True	decimal	12.3400	NA	NA	NA	NA	NA	12.3400	True
+10	git	A	C	STRICT	cedar.commit	unique	S17	S17	F417	F417	True	True	oid	d9136ab01f72c4e695ba082301b5a26d4d09e7fc	NA	NA	NA	NA	NA	d9136ab01f72c4e695ba082301b5a26d4d09e7fc	True
+10	git	A	C	STRICT	cedar.branch	unique	S17	S17	F602	F602	True	True	branch	feature/Parser-v2	NA	NA	NA	NA	NA	feature/Parser-v2	True
+10	git	A	C	STRICT	cedar.path	unique	S17	S17	F238	F238	True	True	path	src/Parser Core/read.py	NA	NA	NA	NA	NA	src/Parser Core/read.py	True
+10	git	A	C	STRICT	maple.commit	unique	S83	S83	F419	F419	True	True	oid	d9136ab91f72c4e695ba082301b5a26d4d09e7fc	NA	NA	NA	NA	NA	d9136ab91f72c4e695ba082301b5a26d4d09e7fc	True
+10	git	A	C	STRICT	maple.branch	unique	S83	S83	F953	F953	True	True	branch	feature/parser-v2	NA	NA	NA	NA	NA	feature/parser-v2	True
+10	git	A	C	STRICT	maple.path	unique	S83	S83	F761	F761	True	True	path	src/parser core/read.py	NA	NA	NA	NA	NA	src/parser core/read.py	True
+11	tests	A	V	STRICT	unit.total	unique	S52	S52	F723	F723	True	NA	count	12	12	True	True	True	True	12	True
+11	tests	A	V	STRICT	unit.passed	unique	S52	S52	F156	F156	True	NA	count	12	12	True	True	True	True	12	True
+11	tests	A	V	STRICT	unit.failed	unique	S52	S52	F364	F364	True	NA	count	0	0	True	True	True	True	0	True
+11	tests	A	V	STRICT	unit.status	unique	S52	S52	F489	F489	True	NA	status	PASSED	PASSED	True	True	True	True	PASSED	True
+11	tests	A	V	STRICT	integration.total	unique	S95	S95	F952	F952	True	NA	count	12	12	True	True	True	True	12	True
+11	tests	A	V	STRICT	integration.passed	unique	S95	S95	F384	F384	True	NA	count	11	11	True	True	True	True	11	True
+11	tests	A	V	STRICT	integration.failed	unique	S95	S95	F651	F651	True	NA	count	1	1	True	True	True	True	1	True
+11	tests	A	V	STRICT	integration.status	unique	S95	S95	F106	F106	True	NA	status	FAILED	FAILED	True	True	True	True	FAILED	True
+12	build	B	V	STRICT	atlas.version	unique	S24	S24	F340	F340	True	NA	version	2.10.0-rc.1+win.07	2.10.0-rc.1+win.07	True	True	True	True	2.10.0-rc.1+win.07	True
+12	build	B	V	STRICT	atlas.path	unique	S24	S24	F588	F588	True	NA	path	R:\Synthetic Builds\atlas\data.bin	R:\Synthetic Builds\atlas\data.bin	True	True	True	True	R:\Synthetic Builds\atlas\data.bin	True
+12	build	B	V	STRICT	atlas.elapsed_ms	unique	S24	S24	F821	F821	True	NA	decimal	0.10000000000000001	0.10000000000000001	True	True	True	True	0.10000000000000001	True
+12	build	B	V	STRICT	lumen.version	unique	S68	S68	F265	F265	True	NA	version	2.1.0-rc.1+win.70	2.1.0-rc.1+win.70	True	True	True	True	2.1.0-rc.1+win.70	True
+12	build	B	V	STRICT	lumen.path	unique	S68	S68	F537	F537	True	NA	path	R:\Synthetic Builds\lumen\data.bin	R:\Synthetic Builds\lumen\data.bin	True	True	True	True	R:\Synthetic Builds\lumen\data.bin	True
+12	build	B	V	STRICT	lumen.elapsed_ms	unique	S68	S68	F172	F172	True	NA	decimal	12.3400	12.3400	True	True	True	True	12.3400	True
