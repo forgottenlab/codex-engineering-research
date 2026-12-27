@@ -22,3 +22,8 @@ references:
     authors:
       - name: "ForgottenLab"
     url: "https://github.com/forgottenlab/codex-engineering-research/blob/main/studies/context-sufficiency/RESEARCH-REPORT.md"
+  - type: report
+    title: "Beyond Token Reduction: Toward Verifiable Agent Workflows"
+    authors:
+      - name: "ForgottenLab"
+    url: "https://github.com/forgottenlab/codex-engineering-research/blob/main/synthesis/README.md"
