@@ -48,3 +48,12 @@ the rights and authority to grant the licenses described below.
   in `studies/context-sufficiency/evidence/answers/` as research evidence.
   These answers are excluded from both grants. Third-party rights and
   applicable model provider terms continue to apply.
+
+## Research series synthesis
+
+ForgottenLab holds copyright in the original synthesis prose in
+[synthesis/README.md](synthesis/README.md) and
+[synthesis/README.zh-CN.md](synthesis/README.zh-CN.md). That prose is licensed
+under **CC BY 4.0** ([full text](LICENSES/CC-BY-4.0.txt)). Attribute it to
+ForgottenLab. Third-party material remains subject to its original rights and
+applicable terms.

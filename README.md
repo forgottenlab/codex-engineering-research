@@ -14,6 +14,12 @@ This archive records how people, local programs, and language models share engin
 - Preserve measured results, software versions, deviations, and blocked cases so comparisons retain their context.
 - Publish reviewed evidence with enough provenance and methodology for readers to check what the available data supports.
 
+## Research series synthesis
+
+[Beyond Token Reduction: Toward Verifiable Agent Workflows](synthesis/README.md) · [简体中文](synthesis/README.zh-CN.md)
+
+The synthesis examines how to obtain a traceable execution result, how to verify exact facts and their sources, and when the available evidence justifies a decision. Its engineering recommendations draw on three studies with different designs.
+
 ## Studies
 
 | Study | Entry points |
