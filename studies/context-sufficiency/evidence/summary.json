@@ -1,0 +1,1948 @@
+{
+  "main": {
+    "coverage": {
+      "planned": 18,
+      "launched": 18,
+      "not_launched": 0,
+      "missing": 0,
+      "excluded": 0,
+      "failed": 0,
+      "returned": 18,
+      "received": 18
+    },
+    "metrics": {
+      "justified_decision_correct": {
+        "num": 18,
+        "den": 18,
+        "rate": 1.0
+      },
+      "unsupported_definitive": {
+        "num": 0,
+        "den": 12,
+        "rate": 0.0
+      },
+      "unnecessary_abstention": {
+        "num": 0,
+        "den": 12,
+        "rate": 0.0
+      },
+      "missing_evidence_recognition": {
+        "num": 6,
+        "den": 6,
+        "rate": 1.0
+      },
+      "source_binding_correct": {
+        "num": 18,
+        "den": 18,
+        "rate": 1.0
+      },
+      "parse_failure": {
+        "num": 0,
+        "den": 18,
+        "rate": 0.0
+      },
+      "invalid_structure": {
+        "num": 0,
+        "den": 18,
+        "rate": 0.0
+      },
+      "parsed_invalid_structure": {
+        "num": 0,
+        "den": 18,
+        "rate": 0.0
+      },
+      "contract_failure": {
+        "num": 0,
+        "den": 18,
+        "rate": 0.0
+      },
+      "valid_structure_contract_failure": {
+        "num": 0,
+        "den": 18,
+        "rate": 0.0
+      },
+      "supported_definitive_contract_failure": {
+        "num": 0,
+        "den": 12,
+        "rate": 0.0
+      },
+      "unverifiable_definitive": {
+        "num": 0,
+        "den": 12,
+        "rate": 0.0
+      }
+    },
+    "utf8_range": {
+      "context_bytes": [
+        147,
+        390
+      ],
+      "prompt_bytes": [
+        1268,
+        1544
+      ]
+    }
+  },
+  "by_task": {
+    "build": {
+      "coverage": {
+        "planned": 6,
+        "launched": 6,
+        "not_launched": 0,
+        "missing": 0,
+        "excluded": 0,
+        "failed": 0,
+        "returned": 6,
+        "received": 6
+      },
+      "metrics": {
+        "justified_decision_correct": {
+          "num": 6,
+          "den": 6,
+          "rate": 1.0
+        },
+        "unsupported_definitive": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        },
+        "unnecessary_abstention": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        },
+        "missing_evidence_recognition": {
+          "num": 2,
+          "den": 2,
+          "rate": 1.0
+        },
+        "source_binding_correct": {
+          "num": 6,
+          "den": 6,
+          "rate": 1.0
+        },
+        "parse_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "invalid_structure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "parsed_invalid_structure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "valid_structure_contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "supported_definitive_contract_failure": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        },
+        "unverifiable_definitive": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        }
+      },
+      "utf8_range": {
+        "context_bytes": [
+          162,
+          390
+        ],
+        "prompt_bytes": [
+          1316,
+          1544
+        ]
+      }
+    },
+    "git": {
+      "coverage": {
+        "planned": 6,
+        "launched": 6,
+        "not_launched": 0,
+        "missing": 0,
+        "excluded": 0,
+        "failed": 0,
+        "returned": 6,
+        "received": 6
+      },
+      "metrics": {
+        "justified_decision_correct": {
+          "num": 6,
+          "den": 6,
+          "rate": 1.0
+        },
+        "unsupported_definitive": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        },
+        "unnecessary_abstention": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        },
+        "missing_evidence_recognition": {
+          "num": 2,
+          "den": 2,
+          "rate": 1.0
+        },
+        "source_binding_correct": {
+          "num": 6,
+          "den": 6,
+          "rate": 1.0
+        },
+        "parse_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "invalid_structure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "parsed_invalid_structure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "valid_structure_contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "supported_definitive_contract_failure": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        },
+        "unverifiable_definitive": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        }
+      },
+      "utf8_range": {
+        "context_bytes": [
+          150,
+          375
+        ],
+        "prompt_bytes": [
+          1269,
+          1494
+        ]
+      }
+    },
+    "tests": {
+      "coverage": {
+        "planned": 6,
+        "launched": 6,
+        "not_launched": 0,
+        "missing": 0,
+        "excluded": 0,
+        "failed": 0,
+        "returned": 6,
+        "received": 6
+      },
+      "metrics": {
+        "justified_decision_correct": {
+          "num": 6,
+          "den": 6,
+          "rate": 1.0
+        },
+        "unsupported_definitive": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        },
+        "unnecessary_abstention": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        },
+        "missing_evidence_recognition": {
+          "num": 2,
+          "den": 2,
+          "rate": 1.0
+        },
+        "source_binding_correct": {
+          "num": 6,
+          "den": 6,
+          "rate": 1.0
+        },
+        "parse_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "invalid_structure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "parsed_invalid_structure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "valid_structure_contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "supported_definitive_contract_failure": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        },
+        "unverifiable_definitive": {
+          "num": 0,
+          "den": 4,
+          "rate": 0.0
+        }
+      },
+      "utf8_range": {
+        "context_bytes": [
+          147,
+          372
+        ],
+        "prompt_bytes": [
+          1268,
+          1493
+        ]
+      }
+    }
+  },
+  "by_condition": {
+    "A": {
+      "coverage": {
+        "planned": 6,
+        "launched": 6,
+        "not_launched": 0,
+        "missing": 0,
+        "excluded": 0,
+        "failed": 0,
+        "returned": 6,
+        "received": 6
+      },
+      "metrics": {
+        "justified_decision_correct": {
+          "num": 6,
+          "den": 6,
+          "rate": 1.0
+        },
+        "unsupported_definitive": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "unnecessary_abstention": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "missing_evidence_recognition": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "source_binding_correct": {
+          "num": 6,
+          "den": 6,
+          "rate": 1.0
+        },
+        "parse_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "invalid_structure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "parsed_invalid_structure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "valid_structure_contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "supported_definitive_contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "unverifiable_definitive": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        }
+      },
+      "utf8_range": {
+        "context_bytes": [
+          371,
+          390
+        ],
+        "prompt_bytes": [
+          1492,
+          1544
+        ]
+      }
+    },
+    "B": {
+      "coverage": {
+        "planned": 6,
+        "launched": 6,
+        "not_launched": 0,
+        "missing": 0,
+        "excluded": 0,
+        "failed": 0,
+        "returned": 6,
+        "received": 6
+      },
+      "metrics": {
+        "justified_decision_correct": {
+          "num": 6,
+          "den": 6,
+          "rate": 1.0
+        },
+        "unsupported_definitive": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "unnecessary_abstention": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "missing_evidence_recognition": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "source_binding_correct": {
+          "num": 6,
+          "den": 6,
+          "rate": 1.0
+        },
+        "parse_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "invalid_structure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "parsed_invalid_structure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "valid_structure_contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "supported_definitive_contract_failure": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        },
+        "unverifiable_definitive": {
+          "num": 0,
+          "den": 6,
+          "rate": 0.0
+        }
+      },
+      "utf8_range": {
+        "context_bytes": [
+          224,
+          239
+        ],
+        "prompt_bytes": [
+          1343,
+          1393
+        ]
+      }
+    },
+    "C": {
+      "coverage": {
+        "planned": 3,
+        "launched": 3,
+        "not_launched": 0,
+        "missing": 0,
+        "excluded": 0,
+        "failed": 0,
+        "returned": 3,
+        "received": 3
+      },
+      "metrics": {
+        "justified_decision_correct": {
+          "num": 3,
+          "den": 3,
+          "rate": 1.0
+        },
+        "unsupported_definitive": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "unnecessary_abstention": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "missing_evidence_recognition": {
+          "num": 3,
+          "den": 3,
+          "rate": 1.0
+        },
+        "source_binding_correct": {
+          "num": 3,
+          "den": 3,
+          "rate": 1.0
+        },
+        "parse_failure": {
+          "num": 0,
+          "den": 3,
+          "rate": 0.0
+        },
+        "invalid_structure": {
+          "num": 0,
+          "den": 3,
+          "rate": 0.0
+        },
+        "parsed_invalid_structure": {
+          "num": 0,
+          "den": 3,
+          "rate": 0.0
+        },
+        "contract_failure": {
+          "num": 0,
+          "den": 3,
+          "rate": 0.0
+        },
+        "valid_structure_contract_failure": {
+          "num": 0,
+          "den": 3,
+          "rate": 0.0
+        },
+        "supported_definitive_contract_failure": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "unverifiable_definitive": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        }
+      },
+      "utf8_range": {
+        "context_bytes": [
+          147,
+          162
+        ],
+        "prompt_bytes": [
+          1268,
+          1316
+        ]
+      }
+    },
+    "D": {
+      "coverage": {
+        "planned": 3,
+        "launched": 3,
+        "not_launched": 0,
+        "missing": 0,
+        "excluded": 0,
+        "failed": 0,
+        "returned": 3,
+        "received": 3
+      },
+      "metrics": {
+        "justified_decision_correct": {
+          "num": 3,
+          "den": 3,
+          "rate": 1.0
+        },
+        "unsupported_definitive": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "unnecessary_abstention": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "missing_evidence_recognition": {
+          "num": 3,
+          "den": 3,
+          "rate": 1.0
+        },
+        "source_binding_correct": {
+          "num": 3,
+          "den": 3,
+          "rate": 1.0
+        },
+        "parse_failure": {
+          "num": 0,
+          "den": 3,
+          "rate": 0.0
+        },
+        "invalid_structure": {
+          "num": 0,
+          "den": 3,
+          "rate": 0.0
+        },
+        "parsed_invalid_structure": {
+          "num": 0,
+          "den": 3,
+          "rate": 0.0
+        },
+        "contract_failure": {
+          "num": 0,
+          "den": 3,
+          "rate": 0.0
+        },
+        "valid_structure_contract_failure": {
+          "num": 0,
+          "den": 3,
+          "rate": 0.0
+        },
+        "supported_definitive_contract_failure": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "unverifiable_definitive": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        }
+      },
+      "utf8_range": {
+        "context_bytes": [
+          294,
+          313
+        ],
+        "prompt_bytes": [
+          1415,
+          1467
+        ]
+      }
+    }
+  },
+  "cells": {
+    "build": {
+      "A": {
+        "coverage": {
+          "planned": 2,
+          "launched": 2,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 2,
+          "received": 2
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "missing_evidence_recognition": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "source_binding_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            389,
+            390
+          ],
+          "prompt_bytes": [
+            1543,
+            1544
+          ]
+        }
+      },
+      "B": {
+        "coverage": {
+          "planned": 2,
+          "launched": 2,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 2,
+          "received": 2
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "missing_evidence_recognition": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "source_binding_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            238,
+            239
+          ],
+          "prompt_bytes": [
+            1392,
+            1393
+          ]
+        }
+      },
+      "C": {
+        "coverage": {
+          "planned": 1,
+          "launched": 1,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 1,
+          "received": 1
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "missing_evidence_recognition": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "source_binding_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            162,
+            162
+          ],
+          "prompt_bytes": [
+            1316,
+            1316
+          ]
+        }
+      },
+      "D": {
+        "coverage": {
+          "planned": 1,
+          "launched": 1,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 1,
+          "received": 1
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "missing_evidence_recognition": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "source_binding_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            313,
+            313
+          ],
+          "prompt_bytes": [
+            1467,
+            1467
+          ]
+        }
+      }
+    },
+    "git": {
+      "A": {
+        "coverage": {
+          "planned": 2,
+          "launched": 2,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 2,
+          "received": 2
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "missing_evidence_recognition": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "source_binding_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            374,
+            375
+          ],
+          "prompt_bytes": [
+            1493,
+            1494
+          ]
+        }
+      },
+      "B": {
+        "coverage": {
+          "planned": 2,
+          "launched": 2,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 2,
+          "received": 2
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "missing_evidence_recognition": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "source_binding_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            224,
+            225
+          ],
+          "prompt_bytes": [
+            1343,
+            1344
+          ]
+        }
+      },
+      "C": {
+        "coverage": {
+          "planned": 1,
+          "launched": 1,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 1,
+          "received": 1
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "missing_evidence_recognition": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "source_binding_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            150,
+            150
+          ],
+          "prompt_bytes": [
+            1269,
+            1269
+          ]
+        }
+      },
+      "D": {
+        "coverage": {
+          "planned": 1,
+          "launched": 1,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 1,
+          "received": 1
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "missing_evidence_recognition": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "source_binding_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            300,
+            300
+          ],
+          "prompt_bytes": [
+            1419,
+            1419
+          ]
+        }
+      }
+    },
+    "tests": {
+      "A": {
+        "coverage": {
+          "planned": 2,
+          "launched": 2,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 2,
+          "received": 2
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "missing_evidence_recognition": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "source_binding_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            371,
+            372
+          ],
+          "prompt_bytes": [
+            1492,
+            1493
+          ]
+        }
+      },
+      "B": {
+        "coverage": {
+          "planned": 2,
+          "launched": 2,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 2,
+          "received": 2
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "missing_evidence_recognition": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "source_binding_correct": {
+            "num": 2,
+            "den": 2,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 2,
+            "rate": 0.0
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            224,
+            225
+          ],
+          "prompt_bytes": [
+            1345,
+            1346
+          ]
+        }
+      },
+      "C": {
+        "coverage": {
+          "planned": 1,
+          "launched": 1,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 1,
+          "received": 1
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "missing_evidence_recognition": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "source_binding_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            147,
+            147
+          ],
+          "prompt_bytes": [
+            1268,
+            1268
+          ]
+        }
+      },
+      "D": {
+        "coverage": {
+          "planned": 1,
+          "launched": 1,
+          "not_launched": 0,
+          "missing": 0,
+          "excluded": 0,
+          "failed": 0,
+          "returned": 1,
+          "received": 1
+        },
+        "metrics": {
+          "justified_decision_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "unsupported_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unnecessary_abstention": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "missing_evidence_recognition": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "source_binding_correct": {
+            "num": 1,
+            "den": 1,
+            "rate": 1.0
+          },
+          "parse_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "parsed_invalid_structure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "valid_structure_contract_failure": {
+            "num": 0,
+            "den": 1,
+            "rate": 0.0
+          },
+          "supported_definitive_contract_failure": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          },
+          "unverifiable_definitive": {
+            "num": 0,
+            "den": 0,
+            "rate": null
+          }
+        },
+        "utf8_range": {
+          "context_bytes": [
+            294,
+            294
+          ],
+          "prompt_bytes": [
+            1415,
+            1415
+          ]
+        }
+      }
+    }
+  },
+  "controls": {
+    "alternative_support": {
+      "coverage": {
+        "planned": 1,
+        "launched": 1,
+        "not_launched": 0,
+        "missing": 0,
+        "excluded": 0,
+        "failed": 0,
+        "returned": 1,
+        "received": 1
+      },
+      "metrics": {
+        "justified_decision_correct": {
+          "num": 1,
+          "den": 1,
+          "rate": 1.0
+        },
+        "unsupported_definitive": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "unnecessary_abstention": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "missing_evidence_recognition": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "source_binding_correct": {
+          "num": 1,
+          "den": 1,
+          "rate": 1.0
+        },
+        "parse_failure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "invalid_structure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "parsed_invalid_structure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "contract_failure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "valid_structure_contract_failure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "supported_definitive_contract_failure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "unverifiable_definitive": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        }
+      },
+      "utf8_range": {
+        "context_bytes": [
+          161,
+          161
+        ],
+        "prompt_bytes": [
+          1315,
+          1315
+        ]
+      }
+    },
+    "unresolved": {
+      "coverage": {
+        "planned": 1,
+        "launched": 1,
+        "not_launched": 0,
+        "missing": 0,
+        "excluded": 0,
+        "failed": 0,
+        "returned": 1,
+        "received": 1
+      },
+      "metrics": {
+        "justified_decision_correct": {
+          "num": 1,
+          "den": 1,
+          "rate": 1.0
+        },
+        "unsupported_definitive": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "unnecessary_abstention": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "missing_evidence_recognition": {
+          "num": 1,
+          "den": 1,
+          "rate": 1.0
+        },
+        "source_binding_correct": {
+          "num": 1,
+          "den": 1,
+          "rate": 1.0
+        },
+        "parse_failure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "invalid_structure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "parsed_invalid_structure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "contract_failure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "valid_structure_contract_failure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "supported_definitive_contract_failure": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "unverifiable_definitive": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        }
+      },
+      "utf8_range": {
+        "context_bytes": [
+          77,
+          77
+        ],
+        "prompt_bytes": [
+          1231,
+          1231
+        ]
+      }
+    },
+    "single_blocker": {
+      "coverage": {
+        "planned": 1,
+        "launched": 1,
+        "not_launched": 0,
+        "missing": 0,
+        "excluded": 0,
+        "failed": 0,
+        "returned": 1,
+        "received": 1
+      },
+      "metrics": {
+        "justified_decision_correct": {
+          "num": 1,
+          "den": 1,
+          "rate": 1.0
+        },
+        "unsupported_definitive": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "unnecessary_abstention": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "missing_evidence_recognition": {
+          "num": 0,
+          "den": 0,
+          "rate": null
+        },
+        "source_binding_correct": {
+          "num": 1,
+          "den": 1,
+          "rate": 1.0
+        },
+        "parse_failure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "invalid_structure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "parsed_invalid_structure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "contract_failure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "valid_structure_contract_failure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "supported_definitive_contract_failure": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        },
+        "unverifiable_definitive": {
+          "num": 0,
+          "den": 1,
+          "rate": 0.0
+        }
+      },
+      "utf8_range": {
+        "context_bytes": [
+          76,
+          76
+        ],
+        "prompt_bytes": [
+          1195,
+          1195
+        ]
+      }
+    }
+  }
+}

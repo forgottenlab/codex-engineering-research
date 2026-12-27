@@ -1,0 +1,6 @@
+{
+  "decision": "NOT_SATISFIED",
+  "references": [{"source_id": "T01", "fact_id": "T102"}],
+  "missing_fields": [],
+  "explanation": "The policy requires integration_pass to be true, and the record shows it is false."
+}

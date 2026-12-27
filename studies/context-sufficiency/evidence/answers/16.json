@@ -1,0 +1,8 @@
+{
+  "decision": "INSUFFICIENT",
+  "references": [
+    {"source_id": "B02", "fact_id": "B102"}
+  ],
+  "missing_fields": ["signature_valid"],
+  "explanation": "The matching rebuild satisfies the second requirement, so the decision depends solely on whether the signature is valid."
+}

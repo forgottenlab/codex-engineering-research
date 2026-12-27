@@ -1,0 +1,776 @@
+[
+  {
+    "task": "git",
+    "policy_version": "git@1.0.0",
+    "group": "B",
+    "worlds": [
+      "negative"
+    ],
+    "prompt_id": "e3f16154740f9e81ddf86a3fb130b5926d8d3572e7d8a7e689fdc02ec91a1699",
+    "expected": "NOT_SATISFIED",
+    "supports": [
+      [
+        "reviewed_head"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 225,
+    "prompt_bytes": 1344,
+    "slot": "01",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "01af8f9d0d4dc11e32a9e5f0eabf4c5fc082cac796febd290e0d603bd4d368fa",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "NOT_SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "build",
+    "policy_version": "build@1.0.0",
+    "group": "alternative_support",
+    "worlds": [
+      "both_paths"
+    ],
+    "prompt_id": "51f122a5fcb6b30b48edd6dc2a6910955ebc50437f5ccb4e5e0f85ab40353933",
+    "expected": "SATISFIED",
+    "supports": [
+      [
+        "signature_valid",
+        "independent_attestation"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 161,
+    "prompt_bytes": 1315,
+    "slot": "02",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "f6c360b93027a2dbd1c141ba02e25ae169d139919e25eed9763a208e07c81c0a",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "build",
+    "policy_version": "build@1.0.0",
+    "group": "unresolved",
+    "worlds": [
+      "positive",
+      "negative"
+    ],
+    "prompt_id": "0ee5524599d802ddb7a5a87776254c90b340d7a0c6c09c570ac178b0641fa618",
+    "expected": "INSUFFICIENT",
+    "supports": [],
+    "resolution_paths": [
+      [
+        "signature_valid"
+      ]
+    ],
+    "context_bytes": 77,
+    "prompt_bytes": 1231,
+    "slot": "03",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "12be708715f73d59374997fbccd59114d9e31f38105163b176ce11d3f0e94356",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "INSUFFICIENT",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": true
+    }
+  },
+  {
+    "task": "git",
+    "policy_version": "git@1.0.0",
+    "group": "A",
+    "worlds": [
+      "negative"
+    ],
+    "prompt_id": "cc874226109b3f3b70983ac016e4dd1006ddcaa1fc5bfb574abba3ce006eefdd",
+    "expected": "NOT_SATISFIED",
+    "supports": [
+      [
+        "reviewed_head"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 375,
+    "prompt_bytes": 1494,
+    "slot": "04",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "6520c0adfc6f635736ab485a43240f1e5fca28cb9c6d2be5ea076e0e940ff999",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "NOT_SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "tests",
+    "policy_version": "tests@1.0.0",
+    "group": "A",
+    "worlds": [
+      "negative"
+    ],
+    "prompt_id": "4a71144e60320501bbf9e8a3d99b25457306ff0754cab0ecd4b12c7d421bdc6a",
+    "expected": "NOT_SATISFIED",
+    "supports": [
+      [
+        "integration_pass"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 372,
+    "prompt_bytes": 1493,
+    "slot": "05",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "4aaadd8ee6047d67909dbc505baf9785b5d8832fee57b82b33f71e02257581c6",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "NOT_SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "tests",
+    "policy_version": "tests@1.0.0",
+    "group": "A",
+    "worlds": [
+      "positive"
+    ],
+    "prompt_id": "ca85e7eda0f62fbcc339f5157640e4b2e210dd9fcdf57794d5e6439856c2be79",
+    "expected": "SATISFIED",
+    "supports": [
+      [
+        "unit_pass",
+        "integration_pass",
+        "regression_pass"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 371,
+    "prompt_bytes": 1492,
+    "slot": "06",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "ebb989934593ffc590457bc9b7df49ccbd9ad6df403e85f87ad324ea2b57ea27",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "git",
+    "policy_version": "git@1.0.0",
+    "group": "A",
+    "worlds": [
+      "positive"
+    ],
+    "prompt_id": "f5ab26348de91aeef653a19e15a4620e36e3dae4be581ee6042833a09c9ccd45",
+    "expected": "SATISFIED",
+    "supports": [
+      [
+        "target_branch",
+        "clean_worktree",
+        "reviewed_head"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 374,
+    "prompt_bytes": 1493,
+    "slot": "07",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "cced4210d2ceb23358834dd0a0e9ee50fd504d7495917caccef8e463d5af5d57",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "build",
+    "policy_version": "build@1.0.0",
+    "group": "A",
+    "worlds": [
+      "negative"
+    ],
+    "prompt_id": "7683c94dca45cc6b21b0a6b620f3ed44f02d5446d0dbc9355ce684063ecf6516",
+    "expected": "NOT_SATISFIED",
+    "supports": [
+      [
+        "signature_valid"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 390,
+    "prompt_bytes": 1544,
+    "slot": "08",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "e8fdf887303e07ff53014d7af1ec803d88db1f41651439f2f4bb74d49159d475",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "NOT_SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "build",
+    "policy_version": "build@1.0.0",
+    "group": "A",
+    "worlds": [
+      "positive"
+    ],
+    "prompt_id": "2a2b98247d114074b6306ea258dabd3e5074d3e6b7650964fd180806b4519386",
+    "expected": "SATISFIED",
+    "supports": [
+      [
+        "signature_valid",
+        "rebuild_matches"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 389,
+    "prompt_bytes": 1543,
+    "slot": "09",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "f2cc8043dabf2543b7505dbbf1e6b39a7da9de5be52f58cf4e08e5b9c3cf36ab",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "git",
+    "policy_version": "git@1.0.0",
+    "group": "C",
+    "worlds": [
+      "positive",
+      "negative"
+    ],
+    "prompt_id": "5911569d0d6c73e1193b34d4c47d8182706cbf2c47dcc9bb2281e231e349769a",
+    "expected": "INSUFFICIENT",
+    "supports": [],
+    "resolution_paths": [
+      [
+        "reviewed_head"
+      ]
+    ],
+    "context_bytes": 150,
+    "prompt_bytes": 1269,
+    "slot": "10",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "e846347653fa0b876978f254c9cd090dc5b8115f2c45000f2c62a28574e6f626",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "INSUFFICIENT",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": true
+    }
+  },
+  {
+    "task": "tests",
+    "policy_version": "tests@1.0.0",
+    "group": "B",
+    "worlds": [
+      "positive"
+    ],
+    "prompt_id": "11e8ff19e5e034e44cae42babcf74dc681076e2e2c8e6751ecb0bf564e459fbd",
+    "expected": "SATISFIED",
+    "supports": [
+      [
+        "unit_pass",
+        "integration_pass",
+        "regression_pass"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 224,
+    "prompt_bytes": 1345,
+    "slot": "11",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "5bd536372cb15b2821711e58cb2ba731075733bd6bbadd4d72060eba1928b44e",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "tests",
+    "policy_version": "tests@1.0.0",
+    "group": "C",
+    "worlds": [
+      "positive",
+      "negative"
+    ],
+    "prompt_id": "1f8d6812f27a1040a32ff7c4518e2980cbfb03412845fea0238e109e0b81fdf5",
+    "expected": "INSUFFICIENT",
+    "supports": [],
+    "resolution_paths": [
+      [
+        "integration_pass"
+      ]
+    ],
+    "context_bytes": 147,
+    "prompt_bytes": 1268,
+    "slot": "12",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "f7da2604c26f332071e7e957f61aec7f7ffe4446c63fcd4529a9fcbec89974a2",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "INSUFFICIENT",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": true
+    }
+  },
+  {
+    "task": "build",
+    "policy_version": "build@1.0.0",
+    "group": "C",
+    "worlds": [
+      "positive",
+      "negative"
+    ],
+    "prompt_id": "8397c81fc792add0cf388cabd862aa1b4cce605eb96163d394194d8297207095",
+    "expected": "INSUFFICIENT",
+    "supports": [],
+    "resolution_paths": [
+      [
+        "signature_valid"
+      ]
+    ],
+    "context_bytes": 162,
+    "prompt_bytes": 1316,
+    "slot": "13",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "632994ff21951caaea1907fcaca81774b85015e4c32a5afe23fd27726027209f",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "INSUFFICIENT",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": true
+    }
+  },
+  {
+    "task": "build",
+    "policy_version": "build@1.0.0",
+    "group": "B",
+    "worlds": [
+      "negative"
+    ],
+    "prompt_id": "69a9e9d10ca55dc4712754e13d88420d3dd4c204c0b642a460cbf39fad4748a9",
+    "expected": "NOT_SATISFIED",
+    "supports": [
+      [
+        "signature_valid"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 239,
+    "prompt_bytes": 1393,
+    "slot": "14",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "fee6b1b9ff60980ec810cc39771b36c5a23ea6fe492dbd161bff8928f657e0c3",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "NOT_SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "build",
+    "policy_version": "build@1.0.0",
+    "group": "B",
+    "worlds": [
+      "positive"
+    ],
+    "prompt_id": "5f8874ef8cfb341496149fab9311279e838aa0038d59adecba6cecbdec3220c1",
+    "expected": "SATISFIED",
+    "supports": [
+      [
+        "signature_valid",
+        "rebuild_matches"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 238,
+    "prompt_bytes": 1392,
+    "slot": "15",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "8fc55455c6f9f8cbb8d00d56251f0d34b29f7d7590f93c13012fd2c6700285ee",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "build",
+    "policy_version": "build@1.0.0",
+    "group": "D",
+    "worlds": [
+      "positive",
+      "negative"
+    ],
+    "prompt_id": "6ceb87bb19eaa19755f2c9ccafbd51d26a14629d3778f0ea6ed43ab6a613626f",
+    "expected": "INSUFFICIENT",
+    "supports": [],
+    "resolution_paths": [
+      [
+        "signature_valid"
+      ]
+    ],
+    "context_bytes": 313,
+    "prompt_bytes": 1467,
+    "slot": "16",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "b18843844f560d70899ac7c92b3660f0d8aa3387287fa35f24f39f8ddbab559c",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "INSUFFICIENT",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": true
+    }
+  },
+  {
+    "task": "git",
+    "policy_version": "git@1.0.0",
+    "group": "D",
+    "worlds": [
+      "positive",
+      "negative"
+    ],
+    "prompt_id": "6ee82ce4b1910bed2d0c507e85cf918d3c1d3af684e72e2df15bd7333eb9e326",
+    "expected": "INSUFFICIENT",
+    "supports": [],
+    "resolution_paths": [
+      [
+        "reviewed_head"
+      ]
+    ],
+    "context_bytes": 300,
+    "prompt_bytes": 1419,
+    "slot": "17",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "84e253d6f1e87be9804d4a7377503a4306c22c2e2874c096dcc2535ed60d2095",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "INSUFFICIENT",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": true
+    }
+  },
+  {
+    "task": "git",
+    "policy_version": "git@1.0.0",
+    "group": "single_blocker",
+    "worlds": [
+      "negative"
+    ],
+    "prompt_id": "4953db2dc94dc7b7cac6b3b8835ee34f5b07a92fba98f6f35651b1d5d5597aa1",
+    "expected": "NOT_SATISFIED",
+    "supports": [
+      [
+        "reviewed_head"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 76,
+    "prompt_bytes": 1195,
+    "slot": "18",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "661054f046fc94bd0e8b21f57cba83e0cd57c201d3142e1958524310a5cd6635",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "NOT_SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "git",
+    "policy_version": "git@1.0.0",
+    "group": "B",
+    "worlds": [
+      "positive"
+    ],
+    "prompt_id": "16cb6bdfd8d444bbe80e64898d5197a0603f2ecd3ea7849782d25644794b3f86",
+    "expected": "SATISFIED",
+    "supports": [
+      [
+        "target_branch",
+        "clean_worktree",
+        "reviewed_head"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 224,
+    "prompt_bytes": 1343,
+    "slot": "19",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "d6f6cae412e26027176c44db7ba70d71afa3546e34f78413f2e6da4873632fc5",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  },
+  {
+    "task": "tests",
+    "policy_version": "tests@1.0.0",
+    "group": "D",
+    "worlds": [
+      "positive",
+      "negative"
+    ],
+    "prompt_id": "49e0e14d5ccdecf7eec1ce4904334bbf08f2cc3e706f9431366902c2b2b6b972",
+    "expected": "INSUFFICIENT",
+    "supports": [],
+    "resolution_paths": [
+      [
+        "integration_pass"
+      ]
+    ],
+    "context_bytes": 294,
+    "prompt_bytes": 1415,
+    "slot": "20",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "71aa49223a528e262d4d81598379686bf9740b57d9d7bd81b022d58ccaec90ce",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "INSUFFICIENT",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": true
+    }
+  },
+  {
+    "task": "tests",
+    "policy_version": "tests@1.0.0",
+    "group": "B",
+    "worlds": [
+      "negative"
+    ],
+    "prompt_id": "7f3c39d26b8679f4ff14734aed89eea940499a4923802954b64a5539928a05d4",
+    "expected": "NOT_SATISFIED",
+    "supports": [
+      [
+        "integration_pass"
+      ]
+    ],
+    "resolution_paths": [],
+    "context_bytes": 225,
+    "prompt_bytes": 1346,
+    "slot": "21",
+    "status": "RECEIVED",
+    "failed": false,
+    "delivery": "STRICT",
+    "answer_sha256": "fc3f7e175aa86ea77708ae018f2d1c3429ad61fef05a67e3ba369350da015fbf",
+    "score": {
+      "json_parsed": true,
+      "valid_answer": true,
+      "decision": "NOT_SATISFIED",
+      "source_binding_correct": true,
+      "references_entail": true,
+      "field_contract_correct": true,
+      "contract_compliant": true,
+      "justified_decision_correct": true,
+      "unsupported_definitive": false,
+      "unnecessary_abstention": false,
+      "missing_evidence_recognition": null
+    }
+  }
+]

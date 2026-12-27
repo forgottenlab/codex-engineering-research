@@ -1,0 +1,6 @@
+{
+  "decision": "NOT_SATISFIED",
+  "references": [{"source_id": "G02", "fact_id": "G103"}],
+  "missing_fields": [],
+  "explanation": "The policy requires reviewed_head to be true, but the record establishes that it is false."
+}

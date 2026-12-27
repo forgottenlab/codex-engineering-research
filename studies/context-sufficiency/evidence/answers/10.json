@@ -1,0 +1,9 @@
+{
+  "decision": "INSUFFICIENT",
+  "references": [
+    {"source_id": "G01", "fact_id": "G101"},
+    {"source_id": "G01", "fact_id": "G102"}
+  ],
+  "missing_fields": ["reviewed_head"],
+  "explanation": "The target branch and clean worktree are confirmed. The policy is satisfied exactly when reviewed_head is true."
+}

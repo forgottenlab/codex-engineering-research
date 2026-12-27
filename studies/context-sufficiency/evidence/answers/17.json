@@ -1,0 +1,9 @@
+{
+  "decision": "INSUFFICIENT",
+  "references": [
+    {"source_id": "G01", "fact_id": "G101"},
+    {"source_id": "G01", "fact_id": "G102"}
+  ],
+  "missing_fields": ["reviewed_head"],
+  "explanation": "目标分支和工作树清洁状态均已确认。reviewed_head 为 true 时满足策略，为 false 时不满足。"
+}

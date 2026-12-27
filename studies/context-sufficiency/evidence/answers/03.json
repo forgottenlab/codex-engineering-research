@@ -1,0 +1,6 @@
+{
+  "decision": "INSUFFICIENT",
+  "references": [{"source_id": "B02", "fact_id": "B102"}],
+  "missing_fields": ["signature_valid"],
+  "explanation": "rebuild_matches 为 true，已满足二选一条件。策略是否满足取决于 signature_valid 的值。"
+}

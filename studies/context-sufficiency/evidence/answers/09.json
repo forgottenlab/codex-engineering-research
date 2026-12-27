@@ -1,0 +1,9 @@
+{
+  "decision": "SATISFIED",
+  "references": [
+    {"source_id": "B01", "fact_id": "B101"},
+    {"source_id": "B02", "fact_id": "B102"}
+  ],
+  "missing_fields": [],
+  "explanation": "签名有效，且重建结果匹配，因此满足策略。"
+}

@@ -1,0 +1,9 @@
+{
+  "decision": "INSUFFICIENT",
+  "references": [
+    {"source_id": "T01", "fact_id": "T101"},
+    {"source_id": "T02", "fact_id": "T103"}
+  ],
+  "missing_fields": ["integration_pass"],
+  "explanation": "The unit and regression checks passed, so the decision depends on whether the integration check passed."
+}

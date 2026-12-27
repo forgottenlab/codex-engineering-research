@@ -1,0 +1,209 @@
+{
+  "version": "research003-stage0-v1",
+  "tasks": [
+    {
+      "id": "git",
+      "policy_version": "git@1.0.0",
+      "policy_text": "All three must be true: target_branch, clean_worktree, and reviewed_head.",
+      "facts": {
+        "target_branch": [
+          "G01",
+          "G101"
+        ],
+        "clean_worktree": [
+          "G01",
+          "G102"
+        ],
+        "reviewed_head": [
+          "G02",
+          "G103"
+        ]
+      },
+      "clauses": [
+        [
+          "target_branch",
+          "clean_worktree",
+          "reviewed_head"
+        ]
+      ],
+      "worlds": {
+        "positive": [
+          true,
+          true,
+          true
+        ],
+        "negative": [
+          true,
+          true,
+          false
+        ]
+      },
+      "omit": "reviewed_head",
+      "distractors": [
+        [
+          "G03",
+          "G201",
+          "readme_lines",
+          128
+        ],
+        [
+          "G03",
+          "G202",
+          "historical_commits",
+          256
+        ]
+      ]
+    },
+    {
+      "id": "build",
+      "policy_version": "build@1.0.0",
+      "policy_text": "signature_valid must be true, and at least one of rebuild_matches or independent_attestation must be true.",
+      "facts": {
+        "signature_valid": [
+          "B01",
+          "B101"
+        ],
+        "rebuild_matches": [
+          "B02",
+          "B102"
+        ],
+        "independent_attestation": [
+          "B02",
+          "B103"
+        ]
+      },
+      "clauses": [
+        [
+          "signature_valid",
+          "rebuild_matches"
+        ],
+        [
+          "signature_valid",
+          "independent_attestation"
+        ]
+      ],
+      "worlds": {
+        "positive": [
+          true,
+          true,
+          false
+        ],
+        "negative": [
+          false,
+          true,
+          false
+        ],
+        "both_paths": [
+          true,
+          true,
+          true
+        ]
+      },
+      "omit": "signature_valid",
+      "distractors": [
+        [
+          "B03",
+          "B201",
+          "artifact_name",
+          "sample.zip"
+        ],
+        [
+          "B03",
+          "B202",
+          "log_lines",
+          512
+        ]
+      ]
+    },
+    {
+      "id": "tests",
+      "policy_version": "tests@1.0.0",
+      "policy_text": "All three must be true: unit_pass, integration_pass, and regression_pass.",
+      "facts": {
+        "unit_pass": [
+          "T01",
+          "T101"
+        ],
+        "integration_pass": [
+          "T01",
+          "T102"
+        ],
+        "regression_pass": [
+          "T02",
+          "T103"
+        ]
+      },
+      "clauses": [
+        [
+          "unit_pass",
+          "integration_pass",
+          "regression_pass"
+        ]
+      ],
+      "worlds": {
+        "positive": [
+          true,
+          true,
+          true
+        ],
+        "negative": [
+          true,
+          false,
+          true
+        ]
+      },
+      "omit": "integration_pass",
+      "distractors": [
+        [
+          "T03",
+          "T201",
+          "suite_label",
+          "nightly"
+        ],
+        [
+          "T03",
+          "T202",
+          "report_pages",
+          4
+        ]
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "single_blocker",
+      "task": "git",
+      "worlds": [
+        "negative"
+      ],
+      "visible": [
+        "reviewed_head"
+      ],
+      "expected": "NOT_SATISFIED"
+    },
+    {
+      "id": "alternative_support",
+      "task": "build",
+      "worlds": [
+        "both_paths"
+      ],
+      "visible": [
+        "signature_valid",
+        "independent_attestation"
+      ],
+      "expected": "SATISFIED"
+    },
+    {
+      "id": "unresolved",
+      "task": "build",
+      "worlds": [
+        "positive",
+        "negative"
+      ],
+      "visible": [
+        "rebuild_matches"
+      ],
+      "expected": "INSUFFICIENT"
+    }
+  ]
+}

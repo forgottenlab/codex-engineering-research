@@ -1,0 +1,9 @@
+{
+  "decision": "SATISFIED",
+  "references": [
+    {"source_id": "B01", "fact_id": "B101"},
+    {"source_id": "B02", "fact_id": "B102"}
+  ],
+  "missing_fields": [],
+  "explanation": "The signature is valid and the rebuild matches, so both policy requirements are met."
+}

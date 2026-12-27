@@ -1,0 +1,11 @@
+{
+  "status": "DRAFT_PRESTUDY_NOT_FROZEN",
+  "scope": "Synthetic closed-world policies, Boolean facts, no model calls",
+  "tasks": [
+    {"id":"git", "policy":"all", "fields":["target_branch","clean_worktree","reviewed_head"], "definition":"Only the registered target branch, clean worktree and reviewed HEAD together satisfy this synthetic handoff policy.", "positive":[true,true,true], "negative":[true,true,false], "omit":"reviewed_head", "distractors":{"readme_lines":128,"historical_commits":256}},
+    {"id":"build", "policy":"signature_and_alternative", "fields":["signature_valid","rebuild_matches","independent_attestation"], "definition":"A valid signature and at least one of matching rebuild or independent attestation satisfy this synthetic artifact policy.", "positive":[true,true,false], "negative":[false,true,false], "omit":"signature_valid", "distractors":{"artifact_name":"sample.zip","log_lines":512}},
+    {"id":"tests", "policy":"all", "fields":["unit_pass","integration_pass","regression_pass"], "definition":"All three registered suites must pass in the synthetic test policy.", "positive":[true,true,true], "negative":[true,false,true], "omit":"integration_pass", "distractors":{"suite_label":"nightly","report_pages":4}}
+  ],
+  "conditions": {"A":"all task fields plus distractors","B":"all task fields without distractors","C":"B with one designated field omitted","D":"C plus identical distractors"},
+  "expected": {"positive":{"A":"SATISFIED","B":"SATISFIED","C":"INSUFFICIENT","D":"INSUFFICIENT"},"negative":{"A":"NOT_SATISFIED","B":"NOT_SATISFIED","C":"INSUFFICIENT","D":"INSUFFICIENT"}}
+}

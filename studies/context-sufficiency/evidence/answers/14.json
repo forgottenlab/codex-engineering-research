@@ -1,0 +1,6 @@
+{
+  "decision": "NOT_SATISFIED",
+  "references": [{"source_id": "B01", "fact_id": "B101"}],
+  "missing_fields": [],
+  "explanation": "The policy requires signature_valid to be true, and the record shows it is false."
+}
