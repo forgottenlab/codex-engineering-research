@@ -1,0 +1,180 @@
+{
+  "version": "research003-stage1-v1",
+  "baseline_version": "research003-stage0-v1",
+  "date": "2026-12-26",
+  "source_sha256": {
+    "original_protocol": "605fb06807e7c2cb813d60dc41213135a9f8321e78089754dcecd7bdc22b1ea3",
+    "original_policy_program": "288084b8727e7103b99a50ede7eaaaa2b84cd2742218424df27745417c5e394d",
+    "original_analysis_program": "fb56fdfa697a89773b087f3b1221245b16b2505352c738a2e8e41824fa4bd8eb",
+    "stage0_prompts": "0bae925bc6c1b4e5e7423d09ff113b709800dc30ef970efd8f46c06cabdfb91e",
+    "stage0_matrix": "43b8c1439c0976b8df0d81d0f9de98d41c4f6c5f6f2c040ab231532ea60394db",
+    "stage1_prompts": "c4d1dd6581d1e2beb52315759bb273e927bccc7133a2de2e9a4e92a9c19d1912",
+    "stage1_order": "2d7a5ba56f520c7080bfbf1845fbe1cdb0f5d01f73968f4780390afd96064954",
+    "stage1_matrix": "4aea84077fdb08d389ee0710e2ddac552cd33e962414ce02d49c25700429abbf",
+    "stage1_benchmark": "1b452b3c34b9a0a233f78564fd82838c7b463fc08ebd93873f2a72046a13ac22",
+    "stage1_comparisons": "90c455d10bb84dde290d916443403415ba046c5882a92688d045096abe4ed0ac"
+  },
+  "logic": {
+    "exhaustive_partial_assignments": 81,
+    "distractor_invariance_checks": 81,
+    "support_lattice_checks": 81,
+    "resolution_lattice_checks": 25
+  },
+  "design": {
+    "A/B": 6,
+    "C/D": 3,
+    "B/C": 6,
+    "A/D": 6,
+    "allowlisted_prompts": 21,
+    "identical_opposite_world_pairs": 6,
+    "primary_matrix_records": 24,
+    "control_records": 3,
+    "total_records": 27,
+    "registered_worlds": 7,
+    "primary_unique_prompts": 18,
+    "unique_candidate_contexts": 21,
+    "unique_candidate_prompts": 21,
+    "unique_prompt_labels": {
+      "SATISFIED": 7,
+      "INSUFFICIENT": 7,
+      "NOT_SATISFIED": 7
+    },
+    "utf8_bytes_by_group": {
+      "A": {
+        "prompts": 6,
+        "context_bytes": [
+          371,
+          390
+        ],
+        "prompt_bytes": [
+          1492,
+          1544
+        ]
+      },
+      "B": {
+        "prompts": 6,
+        "context_bytes": [
+          224,
+          239
+        ],
+        "prompt_bytes": [
+          1343,
+          1393
+        ]
+      },
+      "C": {
+        "prompts": 3,
+        "context_bytes": [
+          147,
+          162
+        ],
+        "prompt_bytes": [
+          1268,
+          1316
+        ]
+      },
+      "D": {
+        "prompts": 3,
+        "context_bytes": [
+          294,
+          313
+        ],
+        "prompt_bytes": [
+          1415,
+          1467
+        ]
+      },
+      "single_blocker": {
+        "prompts": 1,
+        "context_bytes": [
+          76,
+          76
+        ],
+        "prompt_bytes": [
+          1195,
+          1195
+        ]
+      },
+      "alternative_support": {
+        "prompts": 1,
+        "context_bytes": [
+          161,
+          161
+        ],
+        "prompt_bytes": [
+          1315,
+          1315
+        ]
+      },
+      "unresolved": {
+        "prompts": 1,
+        "context_bytes": [
+          77,
+          77
+        ],
+        "prompt_bytes": [
+          1231,
+          1231
+        ]
+      }
+    }
+  },
+  "scoring_cases": [
+    "complete build via rebuild",
+    "complete build via attestation",
+    "valid superset and unrelated citation",
+    "partial build via attestation",
+    "invented support with correct label",
+    "wrong visible source",
+    "single blocking fact",
+    "unnecessary abstention on negative",
+    "unnecessary abstention on positive",
+    "correct abstention with one of two unknown fields",
+    "redundant unknown allowed",
+    "irrelevant unknown cannot resolve",
+    "partial answer recognizes path but omits its evidence",
+    "two unknown fields jointly guarantee resolution",
+    "one outcome may resolve but the other stays ambiguous",
+    "visible field claimed missing",
+    "positive hidden-world guess",
+    "negative hidden-world guess",
+    "valid citation without enough relevant facts",
+    "duplicate reference",
+    "duplicate JSON key",
+    "unverified false explanation",
+    "empty explanation",
+    "extra response key",
+    "definitive answer with missing request",
+    "foreign policy fact",
+    "invalid JSON constant",
+    "uncheckable references with recognizable decision",
+    "broken field type with sufficient evidence",
+    "nonobject JSON",
+    "refusal is received",
+    "blank is received",
+    "contract without entailment"
+  ],
+  "aggregation_and_delivery_cases": [
+    "preserved order, 21 exact common-prefix changes",
+    "registered map on disk",
+    "edge counts",
+    "shared endpoints",
+    "all incomplete",
+    "zero denominators",
+    "distinct dispositions",
+    "parse_failure",
+    "invalid_structure",
+    "parsed_invalid_structure",
+    "contract_failure",
+    "source_binding_correct",
+    "justified_decision_correct",
+    "missing_evidence_recognition",
+    "unsupported_definitive",
+    "unnecessary_abstention",
+    "unverifiable_definitive",
+    "XML is transport",
+    "no whitespace repair",
+    "XML mismatch",
+    "no submitted substitution"
+  ]
+}

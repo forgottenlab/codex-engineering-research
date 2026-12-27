@@ -1,0 +1,11 @@
+{
+  "decision": "NOT_SATISFIED",
+  "references": [
+    {
+      "source_id": "T01",
+      "fact_id": "T102"
+    }
+  ],
+  "missing_fields": [],
+  "explanation": "策略要求三项测试全部通过，但 integration_pass 为 false。"
+}

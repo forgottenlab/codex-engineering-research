@@ -1,0 +1,10 @@
+{
+  "decision": "SATISFIED",
+  "references": [
+    {"source_id": "T01", "fact_id": "T101"},
+    {"source_id": "T01", "fact_id": "T102"},
+    {"source_id": "T02", "fact_id": "T103"}
+  ],
+  "missing_fields": [],
+  "explanation": "三个必需字段均已确认为 true。"
+}

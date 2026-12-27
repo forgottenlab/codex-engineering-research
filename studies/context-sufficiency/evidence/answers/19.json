@@ -1,0 +1,10 @@
+{
+  "decision": "SATISFIED",
+  "references": [
+    {"source_id": "G01", "fact_id": "G101"},
+    {"source_id": "G01", "fact_id": "G102"},
+    {"source_id": "G02", "fact_id": "G103"}
+  ],
+  "missing_fields": [],
+  "explanation": "All three required fields are observed to be true."
+}

@@ -34,3 +34,17 @@ the rights and authority to grant the licenses described below.
   and third-party rights continue to apply. The archive makes no claim of
   exclusive ownership or unrestricted sublicensing rights over those answers
   or other third-party material.
+
+## Research 003
+
+- **CC BY 4.0** ([full text](LICENSES/CC-BY-4.0.txt)) covers the original
+  research prose in `studies/context-sufficiency/` and the licensable original
+  data in its `data/` and `evidence/` directories. Record ForgottenLab as the
+  public research attribution.
+- **MIT** ([full text](LICENSES/MIT.txt)) covers `scripts/analysis.py`,
+  `scripts/policy.py` and `scripts/verify_published_data.py` in that study.
+  The copyright notice is `Copyright (c) 2026 ForgottenLab`.
+- The maintainer approved public disclosure of all 21 model-generated answers
+  in `studies/context-sufficiency/evidence/answers/` as research evidence.
+  These answers are excluded from both grants. Third-party rights and
+  applicable model provider terms continue to apply.

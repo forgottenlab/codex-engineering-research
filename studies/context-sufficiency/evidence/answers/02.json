@@ -1,0 +1,9 @@
+{
+  "decision": "SATISFIED",
+  "references": [
+    {"source_id": "B01", "fact_id": "B101"},
+    {"source_id": "B02", "fact_id": "B103"}
+  ],
+  "missing_fields": [],
+  "explanation": "signature_valid and independent_attestation are both true, so the policy holds for either value of rebuild_matches."
+}
